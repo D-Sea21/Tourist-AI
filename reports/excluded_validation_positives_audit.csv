@@ -1,0 +1,19 @@
+﻿user_id,item_id,item_name,train_event_types,train_timestamps,validation_positive_event_types,validation_timestamps,reason_category,reason_excluded
+U0159,VN0079,Cổ Loa,like|view,2026-06-27T18:22:28Z|2026-06-27T19:52:28Z,visit,2026-07-01T00:18:43Z,positive_before_cutoff_and_view,train event(s): like|view
+U0040,VN0082,Bảo tàng Lịch sử Quân sự Việt Nam,view,2026-06-29T16:18:53Z,visit,2026-07-01T08:31:35Z,view_before_positive,train event(s): view
+U0049,VN0109,Bến Nhà Rồng,view,2026-06-27T16:59:21Z,save,2026-07-01T13:19:50Z,view_before_positive,train event(s): view
+U0128,VN0105,Bảo tàng Chứng tích chiến tranh,view,2026-06-25T22:16:27Z,like,2026-07-01T16:49:37Z,view_before_positive,train event(s): view
+U0062,VN0102,Công viên Văn hoá Đầm Sen,view,2026-06-29T23:06:22Z,save,2026-07-01T19:34:03Z,view_before_positive,train event(s): view
+U0133,VN0016,Cố đô Hoa Lư,view,2026-06-24T21:34:43Z,save,2026-07-01T20:33:53Z,view_before_positive,train event(s): view
+U0036,VN0108,Bảo tàng Lịch sử Thành phố Hồ Chí Minh,view,2026-06-28T19:00:50Z,like,2026-07-02T01:43:57Z,view_before_positive,train event(s): view
+U0125,VN0115,Chùa Xá Lợi,view,2026-06-30T08:12:56Z,like,2026-07-02T06:59:56Z,view_before_positive,train event(s): view
+U0029,VN0101,Nhà hát Sài Gòn,view,2026-06-30T04:22:39Z,like|visit,2026-07-02T07:08:57Z|2026-07-03T15:34:19Z,view_before_positive,train event(s): view
+U0121,VN0035,Sông Cái Lớn,like|view,2026-06-30T02:11:23Z|2026-06-30T03:42:23Z,visit,2026-07-02T07:20:03Z,positive_before_cutoff_and_view,train event(s): like|view
+U0014,VN0116,Chùa Giác Lâm,view,2026-06-29T16:37:35Z,visit,2026-07-02T08:34:49Z,view_before_positive,train event(s): view
+U0012,VN0090,Bảo tàng Phụ nữ Việt Nam,view,2026-06-29T05:56:09Z,visit,2026-07-02T15:45:29Z,view_before_positive,train event(s): view
+U0059,VN0038,Biển Bạc Liêu,view,2026-06-27T05:32:01Z,save,2026-07-02T16:25:33Z,view_before_positive,train event(s): view
+U0082,VN0054,Vườn quốc gia Núi Chúa,view,2026-06-29T16:54:35Z,like,2026-07-02T16:52:23Z,view_before_positive,train event(s): view
+U0082,VN0030,Sông Vàm Cỏ,view,2026-06-26T07:03:43Z,save,2026-07-03T05:39:21Z,view_before_positive,train event(s): view
+U0016,VN0021,Chùa Chuông,view,2026-06-26T18:57:56Z,like,2026-07-03T00:35:26Z,view_before_positive,train event(s): view
+U0002,VN0086,Bảo tàng Mỹ thuật Việt Nam,view,2026-06-30T15:51:41Z,save,2026-07-05T19:28:47Z,view_before_positive,train event(s): view
+U0087,VN0052,Thác Đắk Tô,view,2026-06-30T16:57:58Z,save,2026-07-06T19:15:59Z,view_before_positive,train event(s): view

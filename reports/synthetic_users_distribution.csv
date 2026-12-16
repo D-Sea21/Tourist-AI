@@ -1,0 +1,33 @@
+﻿dimension,value,count,share
+user_type,Adventure seeker,17,0.085
+user_type,Beach lover,16,0.08
+user_type,Budget traveler,19,0.095
+user_type,Culture explorer,31,0.155
+user_type,Entertainment seeker,12,0.06
+user_type,Family traveler,25,0.125
+user_type,Food explorer,16,0.08
+user_type,Luxury traveler,14,0.07
+user_type,Mixed-interest traveler,16,0.08
+user_type,Nature lover,21,0.105
+user_type,Spiritual traveler,13,0.065
+preferred_category,adventure,41,0.099274
+preferred_category,beach,41,0.099274
+preferred_category,culture,81,0.196126
+preferred_category,entertainment,58,0.140436
+preferred_category,food,35,0.084746
+preferred_category,nature,99,0.239709
+preferred_category,resort,29,0.070218
+preferred_category,spiritual,29,0.070218
+preferred_region,Bắc,100,0.31746
+preferred_region,Nam,89,0.28254
+preferred_region,Trung,126,0.4
+budget_max_band,2m-5m,82,0.41
+budget_max_band,500k-2m,45,0.225
+budget_max_band,5m+,73,0.365
+trip_duration_days,1,18,0.09
+trip_duration_days,2,30,0.15
+trip_duration_days,3,41,0.205
+trip_duration_days,4,33,0.165
+trip_duration_days,5,41,0.205
+trip_duration_days,6,24,0.12
+trip_duration_days,7,13,0.065

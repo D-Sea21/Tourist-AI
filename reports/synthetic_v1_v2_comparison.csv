@@ -1,0 +1,18 @@
+﻿metric,v1,v2,unit_or_note
+Users,200,200,count/value
+Items,116,116,count/value
+Events,10000,10000,count/value
+Unique user-item pairs,6000,6000,count/value
+Density,0.25862068965517243,0.25862068965517243,ratio
+Sparsity,0.7413793103448276,0.7413793103448276,ratio
+Events per pair,1.6666666666666667,1.6666666666666667,count/value
+Popularity CV,0.18721495666746285,0.19351568411888478,ratio
+Popularity Gini,0.10525,0.1094344827586207,ratio
+Top 10 item share,0.1169,0.1178,ratio
+Preferred positive-pair rate,0.47449470644850816,0.5278955954323001,ratio
+Non-preferred positive-pair rate,0.4706902532084634,0.4006814310051107,ratio
+Disliked positive-pair rate,0.5,0.18248175182481752,ratio
+Preferred mean rating,3.9391025641025643,4.304843304843305,count/value
+Non-preferred mean rating,3.3159722222222223,3.465863453815261,count/value
+Timestamp span,2025-12-02T04:47:01+00:00 — 2026-12-01T19:30:28+00:00,2025-12-02T01:43:03+00:00 — 2026-11-27T19:37:40+00:00,count/value
+Unique sessions,6000,8231,count/value

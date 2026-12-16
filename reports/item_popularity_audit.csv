@@ -1,0 +1,117 @@
+﻿rank_by_interaction_count,item_id,name,category,province,region,interaction_count,view_count,positive_event_count,positive_unique_users,positive_pair_count,positive_pair_rate,positive_event_share,unique_users,unique_user_item_pairs,rating_count,mean_rating,interaction_share,price_known_in_v4,duration_known_in_v4
+1,VN0008,Rừng thông bản Áng,nature,Sơn La,Bắc,128,72,50,39,39,0.541667,0.390625,72,72,6,4,0.0128,False,False
+2,VN0096,Lăng Tự Đức,culture,Huế,Trung,125,68,47,39,39,0.573529,0.376,68,68,10,3.3,0.0125,False,False
+3,VN0051,Vườn Quốc Gia Chư Mom Ray,nature,Quảng Ngãi,Trung,120,66,50,37,37,0.560606,0.416667,66,66,4,3.75,0.012,False,False
+4,VN0001,Cánh đồng Mường Than,nature,Lai Châu,Bắc,119,67,43,34,34,0.507463,0.361345,67,67,9,4.1111,0.0119,False,False
+5,VN0003,Thác Tình Yêu,nature,Lào Cai,Bắc,119,68,40,32,32,0.470588,0.336134,68,68,11,3,0.0119,False,False
+6,VN0067,Khu di tích Truông Bồn,culture,Nghệ An,Trung,118,68,41,33,33,0.485294,0.347458,68,68,9,3.6667,0.0118,False,False
+7,VN0029,Vườn quốc gia U Minh Thượng,nature,An Giang,Nam,111,60,43,35,35,0.583333,0.387387,60,60,8,3.375,0.0111,False,False
+8,VN0068,Đền Thánh Mẫu Liễu Hạnh,culture,Quảng Trị,Trung,111,59,45,36,36,0.610169,0.405405,59,59,7,3.8571,0.0111,False,False
+9,VN0020,Chùa Côn Sơn,culture,Hải Phòng,Bắc,110,65,39,33,33,0.507692,0.354545,65,65,6,3.6667,0.011,False,False
+10,VN0005,Vườn quốc gia Cúc Phương,nature,Ninh Bình,Bắc,108,60,38,31,31,0.516667,0.351852,60,60,10,3.7,0.0108,True,False
+11,VN0035,Sông Cái Lớn,nature,Cần Thơ,Nam,106,64,37,30,30,0.46875,0.349057,64,64,5,3.4,0.0106,False,False
+12,VN0041,Bảo tàng lịch sử Việt Nam,culture,TP. Hồ Chí Minh,Nam,104,59,36,31,31,0.525424,0.346154,59,59,9,3.5556,0.0104,False,False
+13,VN0095,Thành Điện Hải,culture,Đà Nẵng,Trung,104,62,37,31,31,0.5,0.355769,62,62,5,3.4,0.0104,False,False
+14,VN0034,Vườn quốc gia Lò Gò - Xa Mát,nature,Tây Ninh,Nam,103,62,38,29,29,0.467742,0.368932,62,62,3,4,0.0103,False,False
+15,VN0006,Vườn quốc gia Xuân Sơn,nature,Phú Thọ,Bắc,102,55,42,35,35,0.636364,0.411765,55,55,5,3,0.0102,False,False
+16,VN0055,Thác Trắng,nature,Quảng Ngãi,Trung,102,64,30,25,25,0.390625,0.294118,64,64,8,3.75,0.0102,False,False
+17,VN0113,Công viên 30/4,nature,TP. Hồ Chí Minh,Nam,102,57,40,32,32,0.561404,0.392157,57,57,5,2.2,0.0102,False,False
+18,VN0009,Thác Dải Yếm,nature,Sơn La,Bắc,101,62,29,26,26,0.419355,0.287129,62,62,10,3.6,0.0101,False,False
+19,VN0050,Suối Ba Hồ,nature,Khánh Hòa,Trung,101,57,37,28,28,0.491228,0.366337,57,57,7,4,0.0101,False,False
+20,VN0110,Thảo Cầm Viên Sài Gòn,nature,TP. Hồ Chí Minh,Nam,101,57,35,32,32,0.561404,0.346535,57,57,9,3.8889,0.0101,False,False
+21,VN0032,Núi Bà Đen,nature,Tây Ninh,Nam,100,57,37,30,30,0.526316,0.37,57,57,6,4.3333,0.01,False,False
+22,VN0043,Miếu Bà Chúa Xứ,culture,An Giang,Nam,100,59,35,29,29,0.491525,0.35,59,59,6,3.5,0.01,False,False
+23,VN0052,Thác Đắk Tô,nature,Quảng Ngãi,Trung,100,60,34,30,30,0.5,0.34,60,60,6,3.6667,0.01,False,False
+24,VN0054,Vườn quốc gia Núi Chúa,nature,Khánh Hòa,Trung,100,54,41,28,28,0.518519,0.41,54,54,5,4.4,0.01,False,False
+25,VN0070,Địa đạo Vịnh Mốc,culture,Quảng Trị,Trung,100,61,30,26,26,0.42623,0.3,61,61,9,4.2222,0.01,False,False
+26,VN0085,Bảo tàng Hà Nội,culture,Hà Nội,Bắc,100,64,26,22,22,0.34375,0.26,64,64,10,3.6,0.01,False,False
+27,VN0010,Đỉnh Tà Xua,nature,Sơn La,Bắc,99,60,32,28,28,0.466667,0.323232,60,60,7,3.4286,0.0099,False,False
+28,VN0093,Thánh địa Mỹ Sơn,culture,Đà Nẵng,Trung,99,60,32,27,27,0.45,0.323232,60,60,7,3.4286,0.0099,False,False
+29,VN0030,Sông Vàm Cỏ,nature,Tây Ninh,Nam,98,56,36,30,30,0.535714,0.367347,56,56,6,3.1667,0.0098,False,False
+30,VN0087,Khu di tích Phủ Chủ tịch,culture,Hà Nội,Bắc,98,56,36,31,31,0.553571,0.367347,56,56,6,3.8333,0.0098,False,False
+31,VN0019,Chùa Tam Chúc,culture,Ninh Bình,Bắc,97,56,37,31,31,0.553571,0.381443,56,56,4,3.5,0.0097,False,False
+32,VN0033,Hồ Dầu Tiếng,nature,Tây Ninh,Nam,96,55,37,30,30,0.545455,0.385417,55,55,4,4,0.0096,False,False
+33,VN0088,Bảo tàng Phòng không - Không quân,culture,Hà Nội,Bắc,96,56,37,32,32,0.571429,0.385417,56,56,3,4,0.0096,False,False
+34,VN0016,Cố đô Hoa Lư,culture,Ninh Bình,Bắc,95,57,31,28,28,0.491228,0.326316,57,57,7,4.1429,0.0095,True,False
+35,VN0069,Phố cổ Hội An,culture,Đà Nẵng,Trung,95,58,31,26,26,0.448276,0.326316,58,58,6,3.6667,0.0095,True,False
+36,VN0109,Bến Nhà Rồng,culture,TP. Hồ Chí Minh,Nam,95,53,39,31,31,0.584906,0.410526,53,53,3,4.6667,0.0095,False,False
+37,VN0002,Hồ Thủy Điện Lai Châu,nature,Lai Châu,Bắc,94,59,31,26,26,0.440678,0.329787,59,59,4,4,0.0094,False,False
+38,VN0018,Làng cổ Hùng Lô,culture,Phú Thọ,Bắc,93,59,26,22,22,0.372881,0.27957,59,59,8,3.5,0.0093,False,False
+39,VN0007,Vịnh Hạ Long,nature,Quảng Ninh,Bắc,92,57,30,27,27,0.473684,0.326087,57,57,5,4,0.0092,False,False
+40,VN0013,Bãi biển Cồn Đen,beach,Hưng Yên,Bắc,92,61,29,26,26,0.42623,0.315217,61,61,2,4,0.0092,False,False
+41,VN0040,Nhà cổ Trăm Cột,culture,Tây Ninh,Nam,92,56,28,23,23,0.410714,0.304348,56,56,8,3.375,0.0092,False,False
+42,VN0098,Bảo tàng Nghệ thuật Di sản vô giá,culture,Đà Nẵng,Trung,92,53,32,25,25,0.471698,0.347826,53,53,7,4.2857,0.0092,False,False
+43,VN0103,Khu du lịch Văn hóa Suối Tiên,entertainment,TP. Hồ Chí Minh,Nam,92,57,32,30,30,0.526316,0.347826,57,57,3,4,0.0092,False,False
+44,VN0061,Bãi tắm Quy Nhơn,beach,Gia Lai,Trung,91,55,26,21,21,0.381818,0.285714,55,55,10,3.2,0.0091,False,False
+45,VN0066,Nhà Thờ Gỗ Kon Tum,culture,Quảng Ngãi,Trung,91,54,30,26,26,0.481481,0.32967,54,54,7,3.8571,0.0091,False,False
+46,VN0004,Vườn quốc gia Xuân Thủy,nature,Ninh Bình,Bắc,90,60,24,20,20,0.333333,0.266667,60,60,6,3.1667,0.009,False,False
+47,VN0015,Đền Trần,culture,Ninh Bình,Bắc,90,54,29,25,25,0.462963,0.322222,54,54,7,4,0.009,False,False
+48,VN0053,Thác Voi,nature,Lâm Đồng,Trung,90,59,25,21,21,0.355932,0.277778,59,59,6,3.8333,0.009,False,False
+49,VN0080,Phủ Chủ tịch,culture,Hà Nội,Bắc,89,56,29,26,26,0.464286,0.325843,56,56,4,3.75,0.0089,False,False
+50,VN0112,Công viên Chi Lăng,nature,TP. Hồ Chí Minh,Nam,89,56,24,21,21,0.375,0.269663,56,56,9,4,0.0089,False,False
+51,VN0014,Đền Thượng,culture,Lào Cai,Bắc,88,47,35,28,28,0.595745,0.397727,47,47,6,3,0.0088,False,False
+52,VN0079,Cổ Loa,culture,Hà Nội,Bắc,88,52,29,24,24,0.461538,0.329545,52,52,7,3.5714,0.0088,False,False
+53,VN0108,Bảo tàng Lịch sử Thành phố Hồ Chí Minh,culture,TP. Hồ Chí Minh,Nam,88,52,31,24,24,0.461538,0.352273,52,52,5,4,0.0088,False,False
+54,VN0031,Biển Hồ Bể,nature,Cần Thơ,Nam,87,52,29,24,24,0.461538,0.333333,52,52,6,3.3333,0.0087,False,False
+55,VN0044,Khu lăng mộ cụ Nguyễn Đình Chiểu,culture,Vĩnh Long,Nam,87,55,25,18,18,0.327273,0.287356,55,55,7,3.7143,0.0087,False,False
+56,VN0073,Bảo tàng cà phê Thế giới,food,Đắk Lắk,Trung,87,52,30,27,27,0.519231,0.344828,52,52,5,3.4,0.0087,False,False
+57,VN0091,Bắc Bộ phủ,culture,Hà Nội,Bắc,87,53,30,26,26,0.490566,0.344828,53,53,4,3.25,0.0087,False,False
+58,VN0012,Bãi biển Đồng Châu,beach,Hưng Yên,Bắc,86,49,33,24,24,0.489796,0.383721,49,49,4,3,0.0086,False,False
+59,VN0058,Bãi biển An Bàng,beach,Đà Nẵng,Trung,86,48,33,27,27,0.5625,0.383721,48,48,5,3.4,0.0086,False,False
+60,VN0059,Bãi biển Mỹ Khê,beach,Quảng Ngãi,Trung,86,51,29,25,25,0.490196,0.337209,51,51,6,3.8333,0.0086,False,False
+61,VN0039,Bãi biển Ba Động,beach,Vĩnh Long,Nam,85,49,34,27,27,0.55102,0.4,49,49,2,2.5,0.0085,False,False
+62,VN0056,Ruộng bậc thang Pù Luông,nature,Thanh Hóa,Trung,84,54,27,21,21,0.388889,0.321429,54,54,3,3.3333,0.0084,False,False
+63,VN0078,Hoàng thành Thăng Long,culture,Hà Nội,Bắc,84,50,31,26,26,0.52,0.369048,50,50,3,3,0.0084,False,False
+64,VN0089,Đại La,culture,Hà Nội,Bắc,84,48,29,25,25,0.520833,0.345238,48,48,7,3.1429,0.0084,False,False
+65,VN0097,Hoàng thành Huế,culture,Huế,Trung,84,48,31,27,27,0.5625,0.369048,48,48,5,4,0.0084,False,False
+66,VN0028,Đảo Phú Quốc,nature,An Giang,Nam,83,56,22,19,19,0.339286,0.26506,56,56,5,2.8,0.0083,False,False
+67,VN0063,Biển Hồ,beach,Gia Lai,Trung,83,48,27,26,26,0.541667,0.325301,48,48,8,3.875,0.0083,False,False
+68,VN0090,Bảo tàng Phụ nữ Việt Nam,culture,Hà Nội,Bắc,83,51,27,24,24,0.470588,0.325301,51,51,5,4.2,0.0083,False,False
+69,VN0106,Bảo tàng Thành phố Hồ Chí Minh,culture,TP. Hồ Chí Minh,Nam,83,53,26,22,22,0.415094,0.313253,53,53,4,3.5,0.0083,False,False
+70,VN0111,Công viên Tao Đàn,nature,TP. Hồ Chí Minh,Nam,83,56,22,18,18,0.321429,0.26506,56,56,5,3.6,0.0083,False,False
+71,VN0021,Chùa Chuông,culture,Hưng Yên,Bắc,82,51,28,26,26,0.509804,0.341463,51,51,3,3.6667,0.0082,False,False
+72,VN0042,Địa đạo Củ Chi,culture,TP. Hồ Chí Minh,Nam,82,53,24,21,21,0.396226,0.292683,53,53,5,3.6,0.0082,False,False
+73,VN0086,Bảo tàng Mỹ thuật Việt Nam,culture,Hà Nội,Bắc,82,52,23,21,21,0.403846,0.280488,52,52,7,4.2857,0.0082,False,False
+74,VN0105,Bảo tàng Chứng tích chiến tranh,culture,TP. Hồ Chí Minh,Nam,82,53,27,22,22,0.415094,0.329268,53,53,2,4,0.0082,True,False
+75,VN0071,Lăng Khải Định,culture,Huế,Trung,81,53,23,19,19,0.358491,0.283951,53,53,5,4.4,0.0081,False,False
+76,VN0074,VinWonders Nha Trang,entertainment,Khánh Hòa,Trung,81,55,24,21,21,0.381818,0.296296,55,55,2,4,0.0081,False,False
+77,VN0102,Công viên Văn hoá Đầm Sen,entertainment,TP. Hồ Chí Minh,Nam,81,48,30,24,24,0.5,0.37037,48,48,3,4,0.0081,False,False
+78,VN0045,Công viên giải trí Vinpearl Hậu Giang,entertainment,Cần Thơ,Nam,80,52,25,21,21,0.403846,0.3125,52,52,3,4,0.008,False,False
+79,VN0046,Chùa Láng Cát,spiritual,An Giang,Nam,80,46,24,18,18,0.391304,0.3,46,46,10,3.8,0.008,False,False
+80,VN0038,Biển Bạc Liêu,beach,Cà Mau,Nam,79,48,29,24,24,0.5,0.367089,48,48,2,3.5,0.0079,False,False
+81,VN0075,Thiền Viện Trúc Lâm,spiritual,Lâm Đồng,Trung,79,42,35,27,27,0.642857,0.443038,42,42,2,4,0.0079,False,False
+82,VN0101,Nhà hát Sài Gòn,entertainment,TP. Hồ Chí Minh,Nam,79,47,28,22,22,0.468085,0.35443,47,47,4,3.75,0.0079,False,False
+83,VN0104,Nhà hát Bến Thành,entertainment,TP. Hồ Chí Minh,Nam,78,46,29,24,24,0.521739,0.371795,46,46,3,3,0.0078,False,False
+84,VN0048,Chùa Dơi,spiritual,Cần Thơ,Nam,77,49,25,21,21,0.428571,0.324675,49,49,3,2.3333,0.0077,False,False
+85,VN0076,Chùa Thiên Mụ,spiritual,Huế,Trung,77,46,28,20,20,0.434783,0.363636,46,46,3,3.6667,0.0077,False,False
+86,VN0064,Biển Thiên Cầm,beach,Hà Tĩnh,Trung,76,44,26,24,24,0.545455,0.342105,44,44,6,3.3333,0.0076,False,False
+87,VN0072,Lăng Minh Mạng,culture,Huế,Trung,76,42,28,19,19,0.452381,0.368421,42,42,6,4.1667,0.0076,False,False
+88,VN0083,Bảo tàng Hồ Chí Minh,culture,Hà Nội,Bắc,76,45,27,23,23,0.511111,0.355263,45,45,4,3.5,0.0076,False,False
+89,VN0060,Bãi biển Cửa Tùng,beach,Quảng Trị,Trung,75,49,23,21,21,0.428571,0.306667,49,49,3,4.3333,0.0075,False,False
+90,VN0092,Công viên nước Hồ Thủy Tiên,entertainment,Huế,Trung,75,47,28,26,26,0.553191,0.373333,47,47,0,,0.0075,False,False
+91,VN0107,Dinh Độc Lập,culture,TP. Hồ Chí Minh,Nam,75,45,26,22,22,0.488889,0.346667,45,45,4,3.75,0.0075,True,False
+92,VN0024,Nhà thờ Phú Nhai,spiritual,Ninh Bình,Bắc,74,47,21,19,19,0.404255,0.283784,47,47,6,4.3333,0.0074,False,False
+93,VN0094,Kinh thành Huế,culture,Huế,Trung,74,44,29,25,25,0.568182,0.391892,44,44,1,5,0.0074,False,False
+94,VN0057,Bãi biển Cửa Lò,beach,Nghệ An,Trung,72,42,25,19,19,0.452381,0.347222,42,42,5,3,0.0072,False,False
+95,VN0065,Thành cổ Diên Khánh,culture,Khánh Hòa,Trung,72,40,29,23,23,0.575,0.402778,40,40,3,3.3333,0.0072,False,False
+96,VN0099,Chùa Cầu,spiritual,Đà Nẵng,Trung,72,41,26,21,21,0.512195,0.361111,41,41,5,4.2,0.0072,False,False
+97,VN0100,Nhà thờ Núi,spiritual,Khánh Hòa,Trung,71,42,23,19,19,0.452381,0.323944,42,42,6,3.3333,0.0071,False,False
+98,VN0062,Biển Kỳ Co,beach,Gia Lai,Trung,69,45,21,19,19,0.422222,0.304348,45,45,3,3.3333,0.0069,False,False
+99,VN0081,Bảo tàng Dân tộc học Việt Nam,culture,Hà Nội,Bắc,69,46,17,15,15,0.326087,0.246377,46,46,6,3.5,0.0069,False,False
+100,VN0082,Bảo tàng Lịch sử Quân sự Việt Nam,culture,Hà Nội,Bắc,69,43,22,19,19,0.44186,0.318841,43,43,4,3.75,0.0069,False,False
+101,VN0084,Văn Miếu – Quốc Tử Giám,culture,Hà Nội,Bắc,69,41,21,20,20,0.487805,0.304348,41,41,7,3.5714,0.0069,False,False
+102,VN0077,Nhà hát Lớn Hà Nội,entertainment,Hà Nội,Bắc,66,42,20,18,18,0.428571,0.30303,42,42,4,2.5,0.0066,False,False
+103,VN0115,Chùa Xá Lợi,spiritual,TP. Hồ Chí Minh,Nam,66,42,21,16,16,0.380952,0.318182,42,42,3,3.3333,0.0066,False,False
+104,VN0023,Chùa Tiên,spiritual,Lạng Sơn,Bắc,64,38,25,19,19,0.5,0.390625,38,38,1,4,0.0064,False,False
+105,VN0025,Chùa Keo,spiritual,Hưng Yên,Bắc,63,38,22,18,18,0.473684,0.349206,38,38,3,3.3333,0.0063,False,False
+106,VN0037,Biển Tân Thành,beach,Đồng Tháp,Nam,63,41,18,16,16,0.390244,0.285714,41,41,4,4,0.0063,False,False
+107,VN0017,Đền Hùng,culture,Phú Thọ,Bắc,62,45,14,13,13,0.288889,0.225806,45,45,3,3.6667,0.0062,False,False
+108,VN0027,Chùa cổ Bồ Đà,spiritual,Bắc Ninh,Bắc,62,37,22,16,16,0.432432,0.354839,37,37,3,4,0.0062,False,False
+109,VN0022,Công viên Hạ Long,entertainment,Quảng Ninh,Bắc,60,39,17,16,16,0.410256,0.283333,39,39,4,4,0.006,False,False
+110,VN0047,Chùa Tôn Thạnh,spiritual,Tây Ninh,Nam,60,35,21,19,19,0.542857,0.35,35,35,4,2.25,0.006,False,False
+111,VN0114,Nhà thờ Đức Bà Sài Gòn,spiritual,TP. Hồ Chí Minh,Nam,59,35,20,16,16,0.457143,0.338983,35,35,4,3.5,0.0059,False,False
+112,VN0036,Biển Mũi Nai,beach,An Giang,Nam,57,36,17,16,16,0.444444,0.298246,36,36,4,4,0.0057,False,False
+113,VN0116,Chùa Giác Lâm,spiritual,TP. Hồ Chí Minh,Nam,56,35,17,15,15,0.428571,0.303571,35,35,4,3,0.0056,False,False
+114,VN0011,Biển Bãi Cháy,beach,Quảng Ninh,Bắc,55,35,19,16,16,0.457143,0.345455,35,35,1,4,0.0055,False,False
+115,VN0049,Chùa Linh Thứu,spiritual,Đồng Tháp,Nam,53,34,17,16,16,0.470588,0.320755,34,34,2,4.5,0.0053,False,False
+116,VN0026,Nhà thờ Bác Trạch,spiritual,Hưng Yên,Bắc,44,30,13,13,13,0.433333,0.295455,30,30,1,1,0.0044,False,False

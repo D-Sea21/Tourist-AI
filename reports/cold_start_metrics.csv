@@ -1,0 +1,5 @@
+﻿cohort,users,items_unseen_in_train,handling
+new_users_in_test,0,0,none observed in temporal test
+low_history_1_2_positive_pairs,0,0,popularity/content fallback; collaborative has no learned user signal
+no_positive_train_history,0,0,popularity/content fallback; collaborative has no learned user signal
+new_items_in_test,199,0,content metadata or global popularity; CF cannot recommend unseen items

@@ -1,0 +1,62 @@
+﻿dimension,value,count,share
+event_type,like,1500,0.15
+event_type,rating,600,0.06
+event_type,save,1200,0.12
+event_type,view,6000,0.6
+event_type,visit,700,0.07
+item_category,beach,1155,0.1155
+item_category,culture,4101,0.4101
+item_category,entertainment,692,0.0692
+item_category,food,87,0.0087
+item_category,nature,2908,0.2908
+item_category,spiritual,1057,0.1057
+item_region,Bắc,3609,0.3609
+item_region,Nam,3192,0.3192
+item_region,Trung,3199,0.3199
+user_archetype,Adventure seeker,17,0.085
+user_archetype,Beach lover,16,0.08
+user_archetype,Budget traveler,19,0.095
+user_archetype,Culture explorer,31,0.155
+user_archetype,Entertainment seeker,12,0.06
+user_archetype,Family traveler,25,0.125
+user_archetype,Food explorer,16,0.08
+user_archetype,Luxury traveler,14,0.07
+user_archetype,Mixed-interest traveler,16,0.08
+user_archetype,Nature lover,21,0.105
+user_archetype,Spiritual traveler,13,0.065
+preferred_category,adventure,41,0.099274
+preferred_category,beach,41,0.099274
+preferred_category,culture,81,0.196126
+preferred_category,entertainment,58,0.140436
+preferred_category,food,35,0.084746
+preferred_category,nature,99,0.239709
+preferred_category,resort,29,0.070218
+preferred_category,spiritual,29,0.070218
+trip_duration_days,1,18,0.09
+trip_duration_days,2,30,0.15
+trip_duration_days,3,41,0.205
+trip_duration_days,4,33,0.165
+trip_duration_days,5,41,0.205
+trip_duration_days,6,24,0.12
+trip_duration_days,7,13,0.065
+budget_max_band,2m-5m,82,0.41
+budget_max_band,500k-2m,45,0.225
+budget_max_band,5m+,73,0.365
+rating,1,17,0.028333
+rating,2,68,0.113333
+rating,3,181,0.301667
+rating,4,182,0.303333
+rating,5,152,0.253333
+timeline_month,2025-12,809,0.0809
+timeline_month,2026-01,803,0.0803
+timeline_month,2026-02,754,0.0754
+timeline_month,2026-03,928,0.0928
+timeline_month,2026-04,871,0.0871
+timeline_month,2026-05,869,0.0869
+timeline_month,2026-06,813,0.0813
+timeline_month,2026-07,798,0.0798
+timeline_month,2026-08,807,0.0807
+timeline_month,2026-09,777,0.0777
+timeline_month,2026-10,851,0.0851
+timeline_month,2026-11,889,0.0889
+timeline_month,2026-12,31,0.0031

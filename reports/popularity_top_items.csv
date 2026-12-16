@@ -1,0 +1,91 @@
+﻿item_id,name,category,region,positive_event_count_train,weighted_popularity_train,rank,slice
+VN0067,Khu di tích Truông Bồn,culture,Trung,38,55.5,1,catalog
+VN0088,Bảo tàng Phòng không - Không quân,culture,Bắc,33,43.5,2,catalog
+VN0020,Chùa Côn Sơn,culture,Bắc,29,37.5,3,catalog
+VN0033,Hồ Dầu Tiếng,nature,Nam,29,41.0,4,catalog
+VN0072,Lăng Minh Mạng,culture,Trung,28,39.5,5,catalog
+VN0008,Rừng thông bản Áng,nature,Bắc,27,36.0,6,catalog
+VN0055,Thác Trắng,nature,Trung,27,41.0,7,catalog
+VN0096,Lăng Tự Đức,culture,Trung,27,37.5,8,catalog
+VN0014,Đền Thượng,culture,Bắc,26,35.0,9,catalog
+VN0057,Bãi biển Cửa Lò,beach,Trung,25,36.0,10,catalog
+VN0057,Bãi biển Cửa Lò,beach,Trung,25,36.0,1,category:beach
+VN0036,Biển Mũi Nai,beach,Nam,24,33.5,2,category:beach
+VN0064,Biển Thiên Cầm,beach,Trung,20,27.0,3,category:beach
+VN0013,Bãi biển Cồn Đen,beach,Bắc,19,28.5,4,category:beach
+VN0058,Bãi biển An Bàng,beach,Trung,19,24.0,5,category:beach
+VN0061,Bãi tắm Quy Nhơn,beach,Trung,18,24.5,6,category:beach
+VN0037,Biển Tân Thành,beach,Nam,17,24.0,7,category:beach
+VN0059,Bãi biển Mỹ Khê,beach,Trung,17,23.0,8,category:beach
+VN0063,Biển Hồ,beach,Trung,16,22.0,9,category:beach
+VN0012,Bãi biển Đồng Châu,beach,Bắc,15,21.5,10,category:beach
+VN0067,Khu di tích Truông Bồn,culture,Trung,38,55.5,1,category:culture
+VN0088,Bảo tàng Phòng không - Không quân,culture,Bắc,33,43.5,2,category:culture
+VN0020,Chùa Côn Sơn,culture,Bắc,29,37.5,3,category:culture
+VN0072,Lăng Minh Mạng,culture,Trung,28,39.5,4,category:culture
+VN0096,Lăng Tự Đức,culture,Trung,27,37.5,5,category:culture
+VN0014,Đền Thượng,culture,Bắc,26,35.0,6,category:culture
+VN0107,Dinh Độc Lập,culture,Nam,25,37.0,7,category:culture
+VN0078,Hoàng thành Thăng Long,culture,Bắc,24,30.0,8,category:culture
+VN0090,Bảo tàng Phụ nữ Việt Nam,culture,Bắc,24,33.0,9,category:culture
+VN0040,Nhà cổ Trăm Cột,culture,Nam,22,28.5,10,category:culture
+VN0022,Công viên Hạ Long,entertainment,Bắc,21,30.5,1,category:entertainment
+VN0103,Khu du lịch Văn hóa Suối Tiên,entertainment,Nam,21,30.0,2,category:entertainment
+VN0104,Nhà hát Bến Thành,entertainment,Nam,21,28.5,3,category:entertainment
+VN0092,Công viên nước Hồ Thủy Tiên,entertainment,Trung,16,22.0,4,category:entertainment
+VN0102,Công viên Văn hoá Đầm Sen,entertainment,Nam,15,21.0,5,category:entertainment
+VN0077,Nhà hát Lớn Hà Nội,entertainment,Bắc,14,17.0,6,category:entertainment
+VN0045,Công viên giải trí Vinpearl Hậu Giang,entertainment,Nam,12,16.0,7,category:entertainment
+VN0101,Nhà hát Sài Gòn,entertainment,Nam,11,15.5,8,category:entertainment
+VN0074,VinWonders Nha Trang,entertainment,Trung,9,12.5,9,category:entertainment
+VN0073,Bảo tàng cà phê Thế giới,food,Trung,15,18.5,1,category:food
+VN0033,Hồ Dầu Tiếng,nature,Nam,29,41.0,1,category:nature
+VN0008,Rừng thông bản Áng,nature,Bắc,27,36.0,2,category:nature
+VN0055,Thác Trắng,nature,Trung,27,41.0,3,category:nature
+VN0031,Biển Hồ Bể,nature,Nam,24,34.5,4,category:nature
+VN0032,Núi Bà Đen,nature,Nam,24,32.0,5,category:nature
+VN0056,Ruộng bậc thang Pù Luông,nature,Trung,24,34.0,6,category:nature
+VN0010,Đỉnh Tà Xua,nature,Bắc,23,34.0,7,category:nature
+VN0030,Sông Vàm Cỏ,nature,Nam,23,27.0,8,category:nature
+VN0053,Thác Voi,nature,Trung,23,29.5,9,category:nature
+VN0009,Thác Dải Yếm,nature,Bắc,21,31.0,10,category:nature
+VN0100,Nhà thờ Núi,spiritual,Trung,18,23.5,1,category:spiritual
+VN0046,Chùa Láng Cát,spiritual,Nam,17,26.0,2,category:spiritual
+VN0115,Chùa Xá Lợi,spiritual,Nam,17,25.5,3,category:spiritual
+VN0114,Nhà thờ Đức Bà Sài Gòn,spiritual,Nam,12,17.0,4,category:spiritual
+VN0023,Chùa Tiên,spiritual,Bắc,11,15.5,5,category:spiritual
+VN0026,Nhà thờ Bác Trạch,spiritual,Bắc,11,15.0,6,category:spiritual
+VN0047,Chùa Tôn Thạnh,spiritual,Nam,11,14.5,7,category:spiritual
+VN0025,Chùa Keo,spiritual,Bắc,10,16.0,8,category:spiritual
+VN0075,Thiền Viện Trúc Lâm,spiritual,Trung,10,15.0,9,category:spiritual
+VN0076,Chùa Thiên Mụ,spiritual,Trung,10,14.5,10,category:spiritual
+VN0088,Bảo tàng Phòng không - Không quân,culture,Bắc,33,43.5,1,region:Bắc
+VN0020,Chùa Côn Sơn,culture,Bắc,29,37.5,2,region:Bắc
+VN0008,Rừng thông bản Áng,nature,Bắc,27,36.0,3,region:Bắc
+VN0014,Đền Thượng,culture,Bắc,26,35.0,4,region:Bắc
+VN0078,Hoàng thành Thăng Long,culture,Bắc,24,30.0,5,region:Bắc
+VN0090,Bảo tàng Phụ nữ Việt Nam,culture,Bắc,24,33.0,6,region:Bắc
+VN0010,Đỉnh Tà Xua,nature,Bắc,23,34.0,7,region:Bắc
+VN0080,Phủ Chủ tịch,culture,Bắc,22,32.0,8,region:Bắc
+VN0009,Thác Dải Yếm,nature,Bắc,21,31.0,9,region:Bắc
+VN0022,Công viên Hạ Long,entertainment,Bắc,21,30.5,10,region:Bắc
+VN0033,Hồ Dầu Tiếng,nature,Nam,29,41.0,1,region:Nam
+VN0107,Dinh Độc Lập,culture,Nam,25,37.0,2,region:Nam
+VN0031,Biển Hồ Bể,nature,Nam,24,34.5,3,region:Nam
+VN0032,Núi Bà Đen,nature,Nam,24,32.0,4,region:Nam
+VN0036,Biển Mũi Nai,beach,Nam,24,33.5,5,region:Nam
+VN0030,Sông Vàm Cỏ,nature,Nam,23,27.0,6,region:Nam
+VN0040,Nhà cổ Trăm Cột,culture,Nam,22,28.5,7,region:Nam
+VN0105,Bảo tàng Chứng tích chiến tranh,culture,Nam,22,29.5,8,region:Nam
+VN0103,Khu du lịch Văn hóa Suối Tiên,entertainment,Nam,21,30.0,9,region:Nam
+VN0104,Nhà hát Bến Thành,entertainment,Nam,21,28.5,10,region:Nam
+VN0067,Khu di tích Truông Bồn,culture,Trung,38,55.5,1,region:Trung
+VN0072,Lăng Minh Mạng,culture,Trung,28,39.5,2,region:Trung
+VN0055,Thác Trắng,nature,Trung,27,41.0,3,region:Trung
+VN0096,Lăng Tự Đức,culture,Trung,27,37.5,4,region:Trung
+VN0057,Bãi biển Cửa Lò,beach,Trung,25,36.0,5,region:Trung
+VN0056,Ruộng bậc thang Pù Luông,nature,Trung,24,34.0,6,region:Trung
+VN0053,Thác Voi,nature,Trung,23,29.5,7,region:Trung
+VN0095,Thành Điện Hải,culture,Trung,21,28.5,8,region:Trung
+VN0064,Biển Thiên Cầm,beach,Trung,20,27.0,9,region:Trung
+VN0068,Đền Thánh Mẫu Liễu Hạnh,culture,Trung,20,29.0,10,region:Trung

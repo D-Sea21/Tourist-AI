@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "users": 200,
+  "catalog_items": 116,
+  "candidate_user_item_pairs": 23200,
+  "selected_view_pairs": 6000,
+  "event_targets": {
+    "view": 6000,
+    "like": 1500,
+    "save": 1200,
+    "visit": 700,
+    "rating": 600
+  },
+  "event_counts": {
+    "view": 6000,
+    "save": 1200,
+    "like": 1500,
+    "visit": 700,
+    "rating": 600
+  },
+  "weighted_exposures": 5820,
+  "exploration_exposures": 180,
+  "exploration_share": 0.03,
+  "exploration_coverage_introductions": 4,
+  "items_seen_at_least_once": 116,
+  "items_with_weighted_exposure": 116,
+  "items_with_exploration_exposure": 87,
+  "items_seen_only_via_exploration": 0,
+  "dated_provenance_prices_used_in_affinity": 131,
+  "candidate_sampling": "sequential weighted sampling without replacement per user; 3% random exploration slots; no uniform thinning and no per-item coverage quota",
+  "positive_selection": "exact task quotas sampled without replacement using sigmoid affinity propensity; maximum 2 of like/save/visit per pair",
+  "rating_selection": "sampled from visited pairs only; rating timestamp is after visit"
+}

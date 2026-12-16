@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "user_count": 200,
+  "item_count_expected": 116,
+  "event_targets": {
+    "view": 6000,
+    "like": 1500,
+    "save": 1200,
+    "visit": 700,
+    "rating": 600
+  },
+  "time_window_start": "2025-12-02T00:00:00Z",
+  "time_window_end": "2026-12-01T23:59:59Z",
+  "latest_view_offset_days": 10,
+  "exploration_share_of_views": 0.03,
+  "max_positive_followups_per_pair": 2,
+  "same_session_like_save_probability": 0.65,
+  "catalog_path": "data/processed/tourism_catalog/items_v4.csv",
+  "users_v1_path": "data/processed/synthetic/users.csv",
+  "output_dir": "data/processed/synthetic_v2",
+  "users_filename": "users.csv",
+  "interactions_filename": "interactions.csv",
+  "users_are_copied_from_v1": true,
+  "external_api_calls": false,
+  "visualization_backend": "PowerShell System.Drawing (built-in Windows assembly)"
+}

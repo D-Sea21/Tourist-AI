@@ -1,0 +1,55 @@
+{
+  "seed": 42,
+  "timestamp_timezone": "UTC",
+  "train_condition": "timestamp < 2026-07-01T00:00:00Z",
+  "validation_condition": "2026-07-01T00:00:00Z <= timestamp < 2026-10-01T00:00:00Z",
+  "test_condition": "timestamp >= 2026-10-01T00:00:00Z",
+  "positive_events": [
+    "like",
+    "save",
+    "visit"
+  ],
+  "views_are_exposure_only": true,
+  "ratings_are_explicit_and_separate": true,
+  "counts": {
+    "train": {
+      "events": 5908,
+      "users": 200,
+      "items": 116,
+      "positive_events": 1998,
+      "cold_users_vs_train": 0,
+      "cold_items_vs_train": 0,
+      "users_without_train_history": 0,
+      "items_not_in_train": 0,
+      "rating_events": 338
+    },
+    "validation": {
+      "events": 2610,
+      "users": 200,
+      "items": 116,
+      "positive_events": 897,
+      "cold_users_vs_train": 0,
+      "cold_items_vs_train": 0,
+      "users_without_train_history": 0,
+      "items_not_in_train": 0,
+      "rating_events": 165
+    },
+    "test": {
+      "events": 1482,
+      "users": 199,
+      "items": 116,
+      "positive_events": 505,
+      "cold_users_vs_train": 0,
+      "cold_items_vs_train": 0,
+      "users_without_train_history": 0,
+      "items_not_in_train": 0,
+      "rating_events": 97
+    }
+  },
+  "leakage_policy": "Fit all feature transforms and models on train only; validation selects hybrid alpha; test used once for final reporting.",
+  "files": {
+    "train": "accdab898b977250bffe8982c5396d98e2b352c7674892c77c99bc21bf75eccc",
+    "validation": "c9697c4046e8bc6b0341a11df972ce30710db70fb65b2edb64f623268463437e",
+    "test": "19addc850c8d3af1d3ae54021265845f55c5ffae4c15b158b89e39b02ab7dd10"
+  }
+}

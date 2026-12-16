@@ -1,0 +1,4 @@
+﻿partition,events,users,items,positive_events,cold_users_vs_train,cold_items_vs_train,users_without_train_history,items_not_in_train,rating_events,earliest_utc,latest_utc
+train,5908,200,116,1998,0,0,0,0,338,2025-12-02T01:43:03Z,2026-06-30T23:54:53Z
+validation,2610,200,116,897,0,0,0,0,165,2026-07-01T00:18:43Z,2026-09-30T23:45:43Z
+test,1482,199,116,505,0,0,0,0,97,2026-10-01T00:02:36Z,2026-11-27T19:37:40Z

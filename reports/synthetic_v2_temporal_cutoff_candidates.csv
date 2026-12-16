@@ -1,0 +1,10 @@
+﻿train_cutoff_utc,test_start_utc,partition,event_count,positive_event_count,unique_users,unique_items,cold_start_users_vs_train,cold_start_items_vs_train,users_without_train_history,positive_events_for_pairs_viewed_in_train
+2026-06-01T00:00:00Z,2026-09-01T00:00:00Z,train,5035,1710,200,116,0,0,0,0
+2026-06-01T00:00:00Z,2026-09-01T00:00:00Z,validation,2605,876,200,116,0,0,0,12
+2026-06-01T00:00:00Z,2026-09-01T00:00:00Z,test,2360,814,200,116,0,0,0,0
+2026-07-01T00:00:00Z,2026-10-01T00:00:00Z,train,5908,1998,200,116,0,0,0,0
+2026-07-01T00:00:00Z,2026-10-01T00:00:00Z,validation,2610,897,200,116,0,0,0,19
+2026-07-01T00:00:00Z,2026-10-01T00:00:00Z,test,1482,505,199,116,0,0,0,0
+2026-08-01T00:00:00Z,2026-10-01T00:00:00Z,train,6778,2286,200,116,0,0,0,0
+2026-08-01T00:00:00Z,2026-10-01T00:00:00Z,validation,1740,609,200,116,0,0,0,14
+2026-08-01T00:00:00Z,2026-10-01T00:00:00Z,test,1482,505,199,116,0,0,0,0

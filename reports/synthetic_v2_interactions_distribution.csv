@@ -1,0 +1,49 @@
+﻿dimension,value,count,share
+event_type,like,1500,0.15
+event_type,rating,600,0.06
+event_type,save,1200,0.12
+event_type,view,6000,0.6
+event_type,visit,700,0.07
+item_category,beach,1119,0.1119
+item_category,culture,4203,0.4203
+item_category,entertainment,717,0.0717
+item_category,food,76,0.0076
+item_category,nature,2833,0.2833
+item_category,spiritual,1052,0.1052
+item_region,Bắc,3650,0.365
+item_region,Nam,3144,0.3144
+item_region,Trung,3206,0.3206
+user_archetype,Adventure seeker,858,0.0858
+user_archetype,Beach lover,775,0.0775
+user_archetype,Budget traveler,972,0.0972
+user_archetype,Culture explorer,1560,0.156
+user_archetype,Entertainment seeker,631,0.0631
+user_archetype,Family traveler,1247,0.1247
+user_archetype,Food explorer,741,0.0741
+user_archetype,Luxury traveler,696,0.0696
+user_archetype,Mixed-interest traveler,810,0.081
+user_archetype,Nature lover,1049,0.1049
+user_archetype,Spiritual traveler,661,0.0661
+rating,1,9,0.015
+rating,2,35,0.058333
+rating,3,152,0.253333
+rating,4,181,0.301667
+rating,5,223,0.371667
+timeline_month,2025-12,759,0.0759
+timeline_month,2026-01,872,0.0872
+timeline_month,2026-02,750,0.075
+timeline_month,2026-03,899,0.0899
+timeline_month,2026-04,901,0.0901
+timeline_month,2026-05,854,0.0854
+timeline_month,2026-06,873,0.0873
+timeline_month,2026-07,870,0.087
+timeline_month,2026-08,862,0.0862
+timeline_month,2026-09,878,0.0878
+timeline_month,2026-10,834,0.0834
+timeline_month,2026-11,648,0.0648
+view_exposure_method,exploration,180,0.03
+view_exposure_method,weighted,5820,0.97
+pair_preference_relation,disliked,137,0.022833
+pair_preference_relation,other,2052,0.342
+pair_preference_relation,preferred,3065,0.510833
+pair_preference_relation,secondary,746,0.124333

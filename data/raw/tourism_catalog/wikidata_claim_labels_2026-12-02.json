@@ -1,0 +1,3310 @@
+{
+  "claim_ids": [
+    "Q358",
+    "Q1525",
+    "Q1854",
+    "Q1858",
+    "Q2977",
+    "Q11303",
+    "Q11404",
+    "Q12280",
+    "Q12518",
+    "Q16560",
+    "Q16970",
+    "Q18142",
+    "Q19491",
+    "Q22698",
+    "Q22746",
+    "Q22806",
+    "Q23397",
+    "Q24354",
+    "Q25282",
+    "Q33381",
+    "Q33506",
+    "Q35054",
+    "Q35509",
+    "Q36160",
+    "Q36167",
+    "Q36399",
+    "Q36592",
+    "Q37654",
+    "Q39614",
+    "Q41176",
+    "Q43501",
+    "Q44377",
+    "Q44539",
+    "Q46831",
+    "Q55488",
+    "Q57831",
+    "Q88291",
+    "Q120560",
+    "Q153562",
+    "Q158555",
+    "Q162875",
+    "Q167346",
+    "Q174782",
+    "Q194195",
+    "Q199451",
+    "Q207694",
+    "Q216075",
+    "Q220659",
+    "Q276173",
+    "Q330284",
+    "Q381885",
+    "Q481289",
+    "Q483110",
+    "Q537127",
+    "Q575759",
+    "Q602669",
+    "Q618618",
+    "Q644371",
+    "Q676050",
+    "Q687188",
+    "Q702492",
+    "Q811979",
+    "Q839954",
+    "Q842402",
+    "Q864787",
+    "Q890194",
+    "Q926439",
+    "Q1021645",
+    "Q1048241",
+    "Q1048642",
+    "Q1068273",
+    "Q1068842",
+    "Q1070942",
+    "Q1076486",
+    "Q1081138",
+    "Q1134529",
+    "Q1181413",
+    "Q1210334",
+    "Q1248784",
+    "Q1365138",
+    "Q1378975",
+    "Q1429218",
+    "Q1497364",
+    "Q1497375",
+    "Q1825472",
+    "Q1926820",
+    "Q1927073",
+    "Q1971570",
+    "Q2114972",
+    "Q2189978",
+    "Q2200028",
+    "Q2227258",
+    "Q2299149",
+    "Q2389082",
+    "Q2405555",
+    "Q2416723",
+    "Q2552692",
+    "Q2772772",
+    "Q4161959",
+    "Q4817238",
+    "Q4989906",
+    "Q5283266",
+    "Q5393308",
+    "Q6644510",
+    "Q7022659",
+    "Q7560609",
+    "Q10743447",
+    "Q10748583",
+    "Q10831060",
+    "Q12042110",
+    "Q12104174",
+    "Q12357832",
+    "Q15642541",
+    "Q15661340",
+    "Q16479957",
+    "Q16480212",
+    "Q16735822",
+    "Q17431399",
+    "Q22674925",
+    "Q25550691",
+    "Q28194802",
+    "Q32229505",
+    "Q43113623",
+    "Q94993988",
+    "Q105076326",
+    "Q131417547",
+    "Q135026770",
+    "Q135651473",
+    "Q135672028",
+    "Q142127987"
+  ],
+  "errors": [],
+  "entities": {
+    "Q358": {
+      "type": "item",
+      "id": "Q358",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "heritage site"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "di sản"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "general term for a site of cultural heritage for a specific country (please avoid as a P31 value except for large sites containing multiple entities)"
+        },
+        "vi": {
+          "value": "general term for a site of cultural heritage for a specific country (please avoid as a P31 value except for large sites containing multiple entities)",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1525": {
+      "type": "item",
+      "id": "Q1525",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "roundabout"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "vòng xuyến"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "traffic intersection"
+        },
+        "vi": {
+          "value": "traffic intersection",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1854": {
+      "type": "item",
+      "id": "Q1854",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Ho Chi Minh City"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Thành phố Hồ Chí Minh"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "largest city in Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thành phố trực thuộc trung ương của Việt Nam"
+        }
+      }
+    },
+    "Q1858": {
+      "type": "item",
+      "id": "Q1858",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Hanoi"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Hà Nội"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "capital of Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thủ đô của Việt Nam"
+        }
+      }
+    },
+    "Q2977": {
+      "type": "item",
+      "id": "Q2977",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "cathedral"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "nhà thờ chính tòa"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "Christian church, which is seat of a bishop"
+        },
+        "vi": {
+          "value": "Christian church, which is seat of a bishop",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q11303": {
+      "type": "item",
+      "id": "Q11303",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "skyscraper"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "nhà chọc trời"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "very tall building"
+        },
+        "vi": {
+          "value": "very tall building",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q11404": {
+      "type": "item",
+      "id": "Q11404",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "trống"
+        },
+        "en": {
+          "language": "en",
+          "value": "drum"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "Thành viên của nhóm nhạc cụ gõ"
+        },
+        "en": {
+          "language": "en",
+          "value": "type of musical instrument of the percussion family"
+        }
+      }
+    },
+    "Q12280": {
+      "type": "item",
+      "id": "Q12280",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "bridge"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "cầu"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "structure that spans and provides a passage over a road, railway, river, or some other obstacle"
+        },
+        "vi": {
+          "value": "structure that spans and provides a passage over a road, railway, river, or some other obstacle",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q12518": {
+      "type": "item",
+      "id": "Q12518",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "tower"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "tháp"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "structure with height greater than width"
+        },
+        "vi": {
+          "value": "structure with height greater than width",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q16560": {
+      "type": "item",
+      "id": "Q16560",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "palace"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "cung điện"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "grand residence, especially a royal or episcopal residence"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "nơi ở cỡ lớn của hoàng gia, nguyên thủ quốc gia, chức sắc cao cấp"
+        }
+      }
+    },
+    "Q16970": {
+      "type": "item",
+      "id": "Q16970",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "church building"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "nhà thờ Kitô giáo"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "building for Christian worship"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "tòa nhà được dùng cho các buổi thờ phượng Kitô giáo"
+        }
+      }
+    },
+    "Q18142": {
+      "type": "item",
+      "id": "Q18142",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "tower block"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "nhà cao tầng"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "tall building; as opposed to a low-rise building"
+        },
+        "vi": {
+          "value": "tall building; as opposed to a low-rise building",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q19491": {
+      "type": "item",
+      "id": "Q19491",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Nha Trang"
+        },
+        "en": {
+          "language": "en",
+          "value": "Nha Trang"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "city of Vietnam, capital of the Khánh Hòa Province"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thành phố tỉnh lỵ cũ thuộc tỉnh Khánh Hòa"
+        }
+      }
+    },
+    "Q22698": {
+      "type": "item",
+      "id": "Q22698",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "park"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "công viên"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "permanently dedicated recreation area, often open to the public and generally characterized by natural, historic, or landscape features"
+        },
+        "vi": {
+          "value": "permanently dedicated recreation area, often open to the public and generally characterized by natural, historic, or landscape features",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q22746": {
+      "type": "item",
+      "id": "Q22746",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "urban park"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "công viên đô thị"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "park in a city or other incorporated place"
+        },
+        "vi": {
+          "value": "park in a city or other incorporated place",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q22806": {
+      "type": "item",
+      "id": "Q22806",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "national library"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thư viện quốc gia"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "library specifically established by the government"
+        },
+        "vi": {
+          "value": "library specifically established by the government",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q23397": {
+      "type": "item",
+      "id": "Q23397",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "hồ"
+        },
+        "en": {
+          "language": "en",
+          "value": "lake"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "body of relatively still water, localized in a basin"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "khoảng nước đọng tương đối rộng và sâu trong đất liền"
+        }
+      }
+    },
+    "Q24354": {
+      "type": "item",
+      "id": "Q24354",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "theatre building"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "nhà hát"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "building for performances by actors"
+        },
+        "vi": {
+          "value": "building for performances by actors",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q25282": {
+      "type": "item",
+      "id": "Q25282",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Đà Nẵng"
+        },
+        "en": {
+          "language": "en",
+          "value": "Da Nang"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "Municipality of Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thành phố trực thuộc trung ương của Việt Nam"
+        }
+      }
+    },
+    "Q33381": {
+      "type": "item",
+      "id": "Q33381",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Bắc Ninh"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Bắc Ninh"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "provincial city of Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thành phố tỉnh lỵ thuộc tỉnh Bắc Ninh cũ"
+        }
+      }
+    },
+    "Q33506": {
+      "type": "item",
+      "id": "Q33506",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "bảo tàng"
+        },
+        "en": {
+          "language": "en",
+          "value": "museum"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "institution that holds artifacts and other objects of scientific, artistic, cultural, historical, or other importance"
+        },
+        "vi": {
+          "value": "institution that holds artifacts and other objects of scientific, artistic, cultural, historical, or other importance",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q35054": {
+      "type": "item",
+      "id": "Q35054",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "bưu điện"
+        },
+        "en": {
+          "language": "en",
+          "value": "post office"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "customer service facility of a postal system"
+        },
+        "vi": {
+          "value": "customer service facility of a postal system",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q35509": {
+      "type": "item",
+      "id": "Q35509",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "hang"
+        },
+        "en": {
+          "language": "en",
+          "value": "cave"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "natural void under the Earth's surface"
+        },
+        "vi": {
+          "value": "natural void under the Earth's surface",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q36160": {
+      "type": "item",
+      "id": "Q36160",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Hội An"
+        },
+        "en": {
+          "language": "en",
+          "value": "Hội An"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "provincial city of Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thành phố thuộc tỉnh Quảng Nam cũ"
+        }
+      }
+    },
+    "Q36167": {
+      "type": "item",
+      "id": "Q36167",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Huế"
+        },
+        "en": {
+          "language": "en",
+          "value": "Huế"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "thành phố tỉnh lỵ của tỉnh Thừa Thiên Huế"
+        },
+        "en": {
+          "language": "en",
+          "value": "former provincial city of Thừa Thiên Huế province, Vietnam"
+        }
+      }
+    },
+    "Q36399": {
+      "type": "item",
+      "id": "Q36399",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Huế"
+        },
+        "en": {
+          "language": "en",
+          "value": "Huế"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "thành phố trực thuộc trung ương của Việt Nam"
+        },
+        "en": {
+          "language": "en",
+          "value": "municipality of Vietnam"
+        }
+      }
+    },
+    "Q36592": {
+      "type": "item",
+      "id": "Q36592",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "An Giang"
+        },
+        "en": {
+          "language": "en",
+          "value": "An Giang"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "province of Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "tỉnh thuộc vùng Đồng bằng sông Cửu Long, Việt Nam"
+        }
+      }
+    },
+    "Q37654": {
+      "type": "item",
+      "id": "Q37654",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "thị trường"
+        },
+        "en": {
+          "language": "en",
+          "value": "market"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "mechanisms whereby supply and demand confront each other and deals are made, involving places, processes and institutions in which exchanges occur (for physical venues, use Q132510 or Q330284)"
+        },
+        "vi": {
+          "value": "mechanisms whereby supply and demand confront each other and deals are made, involving places, processes and institutions in which exchanges occur (for physical venues, use Q132510 or Q330284)",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q39614": {
+      "type": "item",
+      "id": "Q39614",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "nghĩa trang"
+        },
+        "en": {
+          "language": "en",
+          "value": "cemetery"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "place of burial"
+        },
+        "vi": {
+          "value": "place of burial",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q41176": {
+      "type": "item",
+      "id": "Q41176",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "tòa nhà"
+        },
+        "en": {
+          "language": "en",
+          "value": "building"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "structure, typically enclosed with a roof and walls, standing more or less permanently in one place"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "cấu trúc khép kín có mái và tường, đứng cố định ở một nơi"
+        }
+      }
+    },
+    "Q43501": {
+      "type": "item",
+      "id": "Q43501",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "zoo"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "vườn bách thú"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "collection of assorted wild animal species kept for purposes like: study, conservation and, or, commercial exhibition"
+        },
+        "vi": {
+          "value": "collection of assorted wild animal species kept for purposes like: study, conservation and, or, commercial exhibition",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q44377": {
+      "type": "item",
+      "id": "Q44377",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "hầm"
+        },
+        "en": {
+          "language": "en",
+          "value": "tunnel"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "underground passageway"
+        },
+        "vi": {
+          "value": "underground passageway",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q44539": {
+      "type": "item",
+      "id": "Q44539",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "đền"
+        },
+        "en": {
+          "language": "en",
+          "value": "temple"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "structure reserved for religious or spiritual activities"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "công trình kiến trúc dành riêng cho hoạt động tâm linh như cầu nguyện và hiến tế"
+        }
+      }
+    },
+    "Q46831": {
+      "type": "item",
+      "id": "Q46831",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "dãy núi"
+        },
+        "en": {
+          "language": "en",
+          "value": "mountain range"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "geographic area containing several geologically related mountains"
+        },
+        "vi": {
+          "value": "geographic area containing several geologically related mountains",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q55488": {
+      "type": "item",
+      "id": "Q55488",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "railway station"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "ga đường sắt"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "railway facility where trains regularly stop to load or unload passengers and/or freight"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "công trình đường sắt, địa điểm tàu dừng để bốc dỡ hàng và đón trả khách"
+        }
+      }
+    },
+    "Q57831": {
+      "type": "item",
+      "id": "Q57831",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "fortress"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "pháo đài"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "large fort"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "công sự lớn"
+        }
+      }
+    },
+    "Q88291": {
+      "type": "item",
+      "id": "Q88291",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "citadel"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thành"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "type of fortress protecting a town and naval term for a safe room"
+        },
+        "vi": {
+          "value": "type of fortress protecting a town and naval term for a safe room",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q120560": {
+      "type": "item",
+      "id": "Q120560",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "minor basilica"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "tiểu vương cung thánh đường"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "title given to some Roman Catholic churches"
+        },
+        "vi": {
+          "value": "title given to some Roman Catholic churches",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q153562": {
+      "type": "item",
+      "id": "Q153562",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "nhà hát opera"
+        },
+        "en": {
+          "language": "en",
+          "value": "opera house"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "theatre building used for opera performances"
+        },
+        "vi": {
+          "value": "theatre building used for opera performances",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q158555": {
+      "type": "item",
+      "id": "Q158555",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "cầu dây văng"
+        },
+        "en": {
+          "language": "en",
+          "value": "cable-stayed bridge"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "type of bridge"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Loại cầu có cáp trực tiếp từ tháp"
+        }
+      }
+    },
+    "Q162875": {
+      "type": "item",
+      "id": "Q162875",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "mausoleum"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "lăng"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "monument enclosing the interment space or burial chamber of a deceased person or people"
+        },
+        "vi": {
+          "value": "monument enclosing the interment space or burial chamber of a deceased person or people",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q167346": {
+      "type": "item",
+      "id": "Q167346",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "botanical garden"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "vườn bách thảo"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "area displaying a wide range of plants labelled with their botanical names"
+        },
+        "vi": {
+          "value": "area displaying a wide range of plants labelled with their botanical names",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q174782": {
+      "type": "item",
+      "id": "Q174782",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "quảng trường"
+        },
+        "en": {
+          "language": "en",
+          "value": "square"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "open public spaces in cities or towns, usually rectilinear, surrounded by buildings, and often located at the junction of two or more thoroughfares"
+        },
+        "vi": {
+          "value": "open public spaces in cities or towns, usually rectilinear, surrounded by buildings, and often located at the junction of two or more thoroughfares",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q194195": {
+      "type": "item",
+      "id": "Q194195",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "amusement park"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "công viên giải trí"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "park with rides and attractions"
+        },
+        "vi": {
+          "value": "park with rides and attractions",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q199451": {
+      "type": "item",
+      "id": "Q199451",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "tháp"
+        },
+        "en": {
+          "language": "en",
+          "value": "pagoda"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "tiered tower built in an East Asian style, a kind of decorative garden structure"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "kiến trúc Phật giáo cao nhiều tầng có mái"
+        }
+      }
+    },
+    "Q207694": {
+      "type": "item",
+      "id": "Q207694",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "art museum"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "bảo tàng nghệ thuật"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "building or space for the exhibition of art"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "tòa nhà hoặc không gian để triển lãm nghệ thuật (đối với tổ chức, sử dụng Q3196771)"
+        }
+      }
+    },
+    "Q216075": {
+      "type": "item",
+      "id": "Q216075",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Cần Thơ"
+        },
+        "en": {
+          "language": "en",
+          "value": "Cần Thơ"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "city of Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thành phố trực thuộc trung ương của Việt Nam"
+        }
+      }
+    },
+    "Q220659": {
+      "type": "item",
+      "id": "Q220659",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "archaeological artefact"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "di vật khảo cổ"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "something made or modified by humans and of archaeological interest"
+        },
+        "vi": {
+          "value": "something made or modified by humans and of archaeological interest",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q276173": {
+      "type": "item",
+      "id": "Q276173",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "pavilion"
+        },
+        "vi": {
+          "value": "pavilion",
+          "language": "en",
+          "for-language": "vi"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "small open building in a park or garden, used as a gazebo, restaurant or place to perform music"
+        },
+        "vi": {
+          "value": "small open building in a park or garden, used as a gazebo, restaurant or place to perform music",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q330284": {
+      "type": "item",
+      "id": "Q330284",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "marketplace"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "chợ"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "space in which a market operates"
+        },
+        "vi": {
+          "value": "space in which a market operates",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q381885": {
+      "type": "item",
+      "id": "Q381885",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "tomb"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "ngôi mộ"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "burial place"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "nơi chôn cất"
+        }
+      }
+    },
+    "Q481289": {
+      "type": "item",
+      "id": "Q481289",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "official residence"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "nơi cư trú chính thức"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "residence of heads of state, head of government, governor, religious leader, leaders of international organizations, or other equivalent figure"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "nơi ở chính thức của nguyên thủ quốc gia, thủ tướng, toàn quyền hoặc các quan chức cấp cao khác"
+        }
+      }
+    },
+    "Q483110": {
+      "type": "item",
+      "id": "Q483110",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "sân vận động"
+        },
+        "en": {
+          "language": "en",
+          "value": "stadium"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "place or venue for (mostly) outdoor sports, concerts, or other events"
+        },
+        "vi": {
+          "value": "place or venue for (mostly) outdoor sports, concerts, or other events",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q537127": {
+      "type": "item",
+      "id": "Q537127",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "road bridge"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "cầu đường bộ"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "bridge that carries road traffic"
+        },
+        "vi": {
+          "value": "bridge that carries road traffic",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q575759": {
+      "type": "item",
+      "id": "Q575759",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "war memorial"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "đài tưởng niệm chiến tranh"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "memorial for the victims of a war"
+        },
+        "vi": {
+          "value": "memorial for the victims of a war",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q602669": {
+      "type": "item",
+      "id": "Q602669",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Liên Chiểu"
+        },
+        "en": {
+          "language": "en",
+          "value": "Liên Chiểu"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "Urban District of Da Nang"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận nội thành cũ thuộc thành phố Đà Nẵng"
+        }
+      }
+    },
+    "Q618618": {
+      "type": "item",
+      "id": "Q618618",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "temple of Confucius"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Văn miếu"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "a temple for the veneration of Confucius and the sages and philosophers of Confucianism in Chinese folk religion and other East Asian religions"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "miếu thờ Khổng Tử và các nhà hiền triết, triết gia Nho giáo"
+        }
+      }
+    },
+    "Q644371": {
+      "type": "item",
+      "id": "Q644371",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "international airport"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "sân bay quốc tế"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "airport serving international destinations"
+        },
+        "vi": {
+          "value": "airport serving international destinations",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q676050": {
+      "type": "item",
+      "id": "Q676050",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "old town"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "phố cổ"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "part of a town or city in which the principal public and historic buildings are located"
+        },
+        "vi": {
+          "value": "part of a town or city in which the principal public and historic buildings are located",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q687188": {
+      "type": "item",
+      "id": "Q687188",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "ward of Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "phường"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "đơn vị hành chính cấp cơ sở thứ hai của Việt Nam"
+        },
+        "en": {
+          "language": "en",
+          "value": "second-level, urban administrative unit of Vietnam"
+        }
+      }
+    },
+    "Q702492": {
+      "type": "item",
+      "id": "Q702492",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "đô thị"
+        },
+        "en": {
+          "language": "en",
+          "value": "urban area"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "large area with high population density and infrastructure of built environment"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "khu vực có mật độ dân số cao và cơ sở hạ tầng xây dựng phát triển"
+        }
+      }
+    },
+    "Q811979": {
+      "type": "item",
+      "id": "Q811979",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "built structure"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "công trình kiến trúc"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "human-designed and -made structure"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "công trình xây dựng do con người thiết kế và xây dựng"
+        }
+      }
+    },
+    "Q839954": {
+      "type": "item",
+      "id": "Q839954",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "archaeological site"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "di chỉ"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "place (or group of physical sites) in which evidence of past activity is preserved"
+        },
+        "vi": {
+          "value": "place (or group of physical sites) in which evidence of past activity is preserved",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q842402": {
+      "type": "item",
+      "id": "Q842402",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Hindu temple"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "đền Hindu"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "house of worship in Hinduism"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "nơi thờ phượng trong đạo Hindu"
+        }
+      }
+    },
+    "Q864787": {
+      "type": "item",
+      "id": "Q864787",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Đông Anh"
+        },
+        "en": {
+          "language": "en",
+          "value": "Đông Anh"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "Commune of the rural Hanoi"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "xã ngoại thành Hà Nội"
+        }
+      }
+    },
+    "Q890194": {
+      "type": "item",
+      "id": "Q890194",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Quận Ba Đình"
+        },
+        "en": {
+          "language": "en",
+          "value": "Ba Đình District"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "former urban district of Hanoi"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Quận nội thành cũ thuộc thành phố Hà Nội"
+        }
+      }
+    },
+    "Q926439": {
+      "type": "item",
+      "id": "Q926439",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "street circuit"
+        },
+        "vi": {
+          "value": "street circuit",
+          "language": "en",
+          "for-language": "vi"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "motorsport track composed of public roads of a city"
+        },
+        "vi": {
+          "value": "motorsport track composed of public roads of a city",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1021645": {
+      "type": "item",
+      "id": "Q1021645",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "office building"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "tòa nhà văn phòng"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "building which contains spaces mainly designed to be used for offices"
+        },
+        "vi": {
+          "value": "building which contains spaces mainly designed to be used for offices",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1048241": {
+      "type": "item",
+      "id": "Q1048241",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Mê Linh"
+        },
+        "en": {
+          "language": "en",
+          "value": "Mê Linh"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "Commune of Hanoi"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "xã ngoại thành Hà Nội"
+        }
+      }
+    },
+    "Q1048642": {
+      "type": "item",
+      "id": "Q1048642",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Tây Hồ"
+        },
+        "en": {
+          "language": "en",
+          "value": "Tây Hồ"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "Urban District of Hanoi"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận nội thành cũ thuộc thành phố Hà Nội"
+        }
+      }
+    },
+    "Q1068273": {
+      "type": "item",
+      "id": "Q1068273",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Hải Châu"
+        },
+        "en": {
+          "language": "en",
+          "value": "Hải Châu"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "Urban district of Da Nang"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận trung tâm cũ thuộc thành phố Đà Nẵng"
+        }
+      }
+    },
+    "Q1068842": {
+      "type": "item",
+      "id": "Q1068842",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "footbridge"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "cầu bộ hành"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "bridge designed for pedestrians and in some cases cyclists, animal traffic and horse riders, rather than vehicular traffic"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "cầu được thiết kế dành cho người đi bộ"
+        }
+      }
+    },
+    "Q1070942": {
+      "type": "item",
+      "id": "Q1070942",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "thị trấn của Việt Nam"
+        },
+        "en": {
+          "language": "en",
+          "value": "commune-level town of Vietnam"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "đơn vị hành chính cấp xã cũ tại Việt Nam"
+        },
+        "en": {
+          "language": "en",
+          "value": "former subdivision of Vietnam"
+        }
+      }
+    },
+    "Q1076486": {
+      "type": "item",
+      "id": "Q1076486",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "sports venue"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "địa điểm thể thao"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "facility (building, structure, or place) dedicated to sports"
+        },
+        "vi": {
+          "value": "facility (building, structure, or place) dedicated to sports",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1081138": {
+      "type": "item",
+      "id": "Q1081138",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "historic site"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "di tích lịch sử"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "official location where pieces of political, military or social history have been preserved"
+        },
+        "vi": {
+          "value": "official location where pieces of political, military or social history have been preserved",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1134529": {
+      "type": "item",
+      "id": "Q1134529",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Hoàn Kiếm"
+        },
+        "en": {
+          "language": "en",
+          "value": "Hoàn Kiếm"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "urban district in Hanoi, Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận nội thành cũ thuộc thành phố Hà Nội"
+        }
+      }
+    },
+    "Q1181413": {
+      "type": "item",
+      "id": "Q1181413",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "palace of culture"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Cung văn hóa"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "large house of culture, major club-house (thus named especially in socialist societies)"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Trung tâm cộng đồng ở các nước xã hội chủ nghĩa"
+        }
+      }
+    },
+    "Q1210334": {
+      "type": "item",
+      "id": "Q1210334",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "railway bridge"
+        },
+        "vi": {
+          "value": "railway bridge",
+          "language": "en",
+          "for-language": "vi"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "bridge that can be crossed by a train"
+        },
+        "vi": {
+          "value": "bridge that can be crossed by a train",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1248784": {
+      "type": "item",
+      "id": "Q1248784",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "airport"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "sân bay"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "location where aircraft take off and land with extended support facilities, mostly for commercial air transport"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "sân bay có cơ sở vật chất mở rộng, dành cho vận tải hàng không thương mại"
+        }
+      }
+    },
+    "Q1365138": {
+      "type": "item",
+      "id": "Q1365138",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Sơn Tây"
+        },
+        "en": {
+          "language": "en",
+          "value": "Sơn Tây"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "former district-level town of Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thị xã cũ thuộc thành phố Hà Nội"
+        }
+      }
+    },
+    "Q1378975": {
+      "type": "item",
+      "id": "Q1378975",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "convention center"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "trung tâm hội nghị"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "building designed to hold a convention"
+        },
+        "vi": {
+          "value": "building designed to hold a convention",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1429218": {
+      "type": "item",
+      "id": "Q1429218",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "cantilever bridge"
+        },
+        "vi": {
+          "value": "cantilever bridge",
+          "language": "en",
+          "for-language": "vi"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "bridge built using cantilevers"
+        },
+        "vi": {
+          "value": "bridge built using cantilevers",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1497364": {
+      "type": "item",
+      "id": "Q1497364",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "building complex"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "khu phức hợp"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "set of related buildings"
+        },
+        "vi": {
+          "value": "set of related buildings",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1497375": {
+      "type": "item",
+      "id": "Q1497375",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "architectural ensemble"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quần thể kiến trúc"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "group of multiple related objects, such as buildings"
+        },
+        "vi": {
+          "value": "group of multiple related objects, such as buildings",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1825472": {
+      "type": "item",
+      "id": "Q1825472",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "covered bridge"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "cầu mái che"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "bridge with roof and sidings"
+        },
+        "vi": {
+          "value": "bridge with roof and sidings",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q1926820": {
+      "type": "item",
+      "id": "Q1926820",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Quận 3"
+        },
+        "en": {
+          "language": "en",
+          "value": "District 3"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "urban district of Ho Chi Minh City"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận nội thành cũ thuộc Thành phố Hồ Chí Minh"
+        }
+      }
+    },
+    "Q1927073": {
+      "type": "item",
+      "id": "Q1927073",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Chợ Mới"
+        },
+        "en": {
+          "language": "en",
+          "value": "Chợ Mới"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "rural district of An Giang, Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "huyện thuộc tỉnh An Giang"
+        }
+      }
+    },
+    "Q1971570": {
+      "type": "item",
+      "id": "Q1971570",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "cột cờ"
+        },
+        "en": {
+          "language": "en",
+          "value": "flagpole"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "tháp được sử dụng với mục đích chính là treo cờ"
+        },
+        "en": {
+          "language": "en",
+          "value": "a pole used to display a flag"
+        }
+      }
+    },
+    "Q2114972": {
+      "type": "item",
+      "id": "Q2114972",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "presidential palace"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "dinh tổng thống"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "official residence of a president"
+        },
+        "vi": {
+          "value": "official residence of a president",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q2189978": {
+      "type": "item",
+      "id": "Q2189978",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Bình Thới"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Bình Thới"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "ward of Ho Chi Minh City, Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "phường thuộc Thành phố Hồ Chí Minh, Việt Nam"
+        }
+      }
+    },
+    "Q2200028": {
+      "type": "item",
+      "id": "Q2200028",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Tân Bình"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Tân Bình"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "urban district of Ho Chi Minh City"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận nội thành cũ thuộc Thành phố Hồ Chí Minh"
+        }
+      }
+    },
+    "Q2227258": {
+      "type": "item",
+      "id": "Q2227258",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Quận 5"
+        },
+        "en": {
+          "language": "en",
+          "value": "District 5"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "Urban District of Ho Chi Minh City"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận nội thành cũ thuộc Thành phố Hồ Chí Minh"
+        }
+      }
+    },
+    "Q2299149": {
+      "type": "item",
+      "id": "Q2299149",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Quận 1"
+        },
+        "en": {
+          "language": "en",
+          "value": "District 1"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "urban district of Ho Chi Minh City, Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận nội thành cũ thuộc Thành phố Hồ Chí Minh"
+        }
+      }
+    },
+    "Q2389082": {
+      "type": "item",
+      "id": "Q2389082",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "commune of Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "xã của Việt Nam"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "đơn vị hành chính cấp cơ sở của Việt Nam"
+        },
+        "en": {
+          "language": "en",
+          "value": "type of subdivision of Vietnam"
+        }
+      }
+    },
+    "Q2405555": {
+      "type": "item",
+      "id": "Q2405555",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Cholon"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Chợ Lớn"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "phố người Hoa tại Thành phố Hồ Chí Minh"
+        },
+        "en": {
+          "language": "en",
+          "value": "quarter of Ho Chi Minh City, Vietnam, known as Chinatown"
+        }
+      }
+    },
+    "Q2416723": {
+      "type": "item",
+      "id": "Q2416723",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "theme park"
+        },
+        "vi": {
+          "value": "theme park",
+          "language": "en",
+          "for-language": "vi"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "amusement park focused on a particular theme"
+        },
+        "vi": {
+          "value": "amusement park focused on a particular theme",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q2552692": {
+      "type": "item",
+      "id": "Q2552692",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Bình Thạnh"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Bình Thạnh"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "Urban District of Ho Chi Minh City"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận nội thành cũ thuộc Thành phố Hồ Chí Minh"
+        }
+      }
+    },
+    "Q2772772": {
+      "type": "item",
+      "id": "Q2772772",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "military museum"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "bảo tàng quân sự"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "museum of military and war"
+        },
+        "vi": {
+          "value": "museum of military and war",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q4161959": {
+      "type": "item",
+      "id": "Q4161959",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "đình"
+        },
+        "en": {
+          "language": "en",
+          "value": "Vietnamese communal house"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "công trình tín ngưỡng dân gian Việt Nam"
+        },
+        "en": {
+          "language": "en",
+          "value": "type of building in villages in Vietnam"
+        }
+      }
+    },
+    "Q4817238": {
+      "type": "item",
+      "id": "Q4817238",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Nhà Bè"
+        },
+        "en": {
+          "language": "en",
+          "value": "Nhà Bè"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "rural district of Ho Chi Minh City, Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "huyện cũ thuộc Thành phố Hồ Chí Minh"
+        }
+      }
+    },
+    "Q4989906": {
+      "type": "item",
+      "id": "Q4989906",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "monument"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "tượng đài"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "imposing structure created to commemorate a person or event, or used for that purpose"
+        },
+        "vi": {
+          "value": "imposing structure created to commemorate a person or event, or used for that purpose",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q5283266": {
+      "type": "item",
+      "id": "Q5283266",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Quận 7"
+        },
+        "en": {
+          "language": "en",
+          "value": "District 7"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "Urban District of Ho Chi Minh City"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận nội thành cũ thuộc Thành phố Hồ Chí Minh"
+        }
+      }
+    },
+    "Q5393308": {
+      "type": "item",
+      "id": "Q5393308",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Buddhist temple"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "chùa"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "place of worship for Buddhists"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "nơi thờ phượng của sư tăng Phật giáo"
+        }
+      }
+    },
+    "Q6644510": {
+      "type": "item",
+      "id": "Q6644510",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "urban district"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận của Việt Nam"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "former subdivision of Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "đơn vị hành chính cấp huyện cũ ở khu vực nội thành thuộc các thành phố trực thuộc trung ương tại Việt Nam"
+        }
+      }
+    },
+    "Q7022659": {
+      "type": "item",
+      "id": "Q7022659",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Ngũ Hành Sơn"
+        },
+        "en": {
+          "language": "en",
+          "value": "Ngũ Hành Sơn"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "ward of Da Nang, Vietnam, formerly a district"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "phường thuộc thành phố Đà Nẵng (trước đây là quận)"
+        }
+      }
+    },
+    "Q7560609": {
+      "type": "item",
+      "id": "Q7560609",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Sơn Trà"
+        },
+        "en": {
+          "language": "en",
+          "value": "Sơn Trà"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "urban district of Đà Nẵng, Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận nội thành cũ thuộc thành phố Đà Nẵng"
+        }
+      }
+    },
+    "Q10743447": {
+      "type": "item",
+      "id": "Q10743447",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Bến Thành"
+        },
+        "en": {
+          "language": "en",
+          "value": "Bến Thành"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "phường thuộc Thành phố Hồ Chí Minh"
+        },
+        "en": {
+          "language": "en",
+          "value": "ward of Ho Chi Minh City"
+        }
+      }
+    },
+    "Q10748583": {
+      "type": "item",
+      "id": "Q10748583",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "chùa Việt Nam"
+        },
+        "en": {
+          "language": "en",
+          "value": "Buddhist temple in Vietnam"
+        }
+      },
+      "descriptions": {}
+    },
+    "Q10831060": {
+      "type": "item",
+      "id": "Q10831060",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Tây Mỗ"
+        },
+        "en": {
+          "language": "en",
+          "value": "Tây Mỗ"
+        }
+      },
+      "descriptions": {}
+    },
+    "Q12042110": {
+      "type": "item",
+      "id": "Q12042110",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "steel bridge"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "cầu thép"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "bridge made of steel"
+        },
+        "vi": {
+          "value": "bridge made of steel",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q12104174": {
+      "type": "item",
+      "id": "Q12104174",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "ethnographic museum"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "bảo tàng dân tộc ký"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "institution that preserves, collects, and displays ethnographic objects"
+        },
+        "vi": {
+          "value": "institution that preserves, collects, and displays ethnographic objects",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q12357832": {
+      "type": "item",
+      "id": "Q12357832",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "second-level administrative division"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "đơn vị hành chính cấp 2"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "administrative division subordinate to or under administration of a first-level division"
+        },
+        "vi": {
+          "value": "administrative division subordinate to or under administration of a first-level division",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q15642541": {
+      "type": "item",
+      "id": "Q15642541",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "human-geographic territorial entity"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thực thể lãnh thổ địa lý – nhân văn"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "territorial entity of which the borders are determined by physiographic and human features"
+        },
+        "vi": {
+          "value": "territorial entity of which the borders are determined by physiographic and human features",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q15661340": {
+      "type": "item",
+      "id": "Q15661340",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "ancient city"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thành phố cổ"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "city in historical records"
+        },
+        "vi": {
+          "value": "city in historical records",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q16479957": {
+      "type": "item",
+      "id": "Q16479957",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Nam Từ Liêm"
+        },
+        "en": {
+          "language": "en",
+          "value": "Nam Từ Liêm"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "urban district in Hanoi, Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "quận nội thành cũ thuộc thành phố Hà Nội"
+        }
+      }
+    },
+    "Q16480212": {
+      "type": "item",
+      "id": "Q16480212",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Tràng Tiền"
+        },
+        "en": {
+          "language": "en",
+          "value": "Tràng Tiền"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "phường thuộc Hoàn Kiếm"
+        },
+        "en": {
+          "language": "en",
+          "value": "ward in Hoan Kiem district, Hanoi city, Vietnam"
+        }
+      }
+    },
+    "Q16735822": {
+      "type": "item",
+      "id": "Q16735822",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "history museum"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "bảo tàng lịch sử"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "museum covering the knowledge of human history"
+        },
+        "vi": {
+          "value": "museum covering the knowledge of human history",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q17431399": {
+      "type": "item",
+      "id": "Q17431399",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "national museum"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "bảo tàng quốc gia"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "museum maintained by a national authority"
+        },
+        "vi": {
+          "value": "museum maintained by a national authority",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q22674925": {
+      "type": "item",
+      "id": "Q22674925",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "former settlement"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "khu định cư cũ"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "settlement that no longer exists, e.g. because it was abandoned, destroyed, abolished or it became part of another settlement"
+        },
+        "vi": {
+          "value": "settlement that no longer exists, e.g. because it was abandoned, destroyed, abolished or it became part of another settlement",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q25550691": {
+      "type": "item",
+      "id": "Q25550691",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "city hall"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "tòa thị chính"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "chief administrative seat of a municipality"
+        },
+        "vi": {
+          "value": "chief administrative seat of a municipality",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q28194802": {
+      "type": "item",
+      "id": "Q28194802",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "tunnel network"
+        },
+        "vi": {
+          "value": "tunnel network",
+          "language": "en",
+          "for-language": "vi"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "network of tunnels used for storing or transporting people or material items"
+        },
+        "vi": {
+          "value": "network of tunnels used for storing or transporting people or material items",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q32229505": {
+      "type": "item",
+      "id": "Q32229505",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Tân Định"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Tân Định"
+        }
+      },
+      "descriptions": {
+        "vi": {
+          "language": "vi",
+          "value": "phường thuộc Thành phố Hồ Chí Minh"
+        },
+        "en": {
+          "language": "en",
+          "value": "ward of Ho Chi Minh City"
+        }
+      }
+    },
+    "Q43113623": {
+      "type": "item",
+      "id": "Q43113623",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "part of UNESCO World Heritage Site"
+        },
+        "vi": {
+          "value": "part of UNESCO World Heritage Site",
+          "language": "en",
+          "for-language": "vi"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "component forming part of a UNESCO World Heritage Site"
+        },
+        "vi": {
+          "value": "component forming part of a UNESCO World Heritage Site",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q94993988": {
+      "type": "item",
+      "id": "Q94993988",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "commercial traffic aerodrome"
+        },
+        "vi": {
+          "value": "commercial traffic aerodrome",
+          "language": "mul",
+          "for-language": "vi"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "aerodrome having commercial flights not just hobbyists"
+        },
+        "vi": {
+          "value": "aerodrome having commercial flights not just hobbyists",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    },
+    "Q105076326": {
+      "type": "item",
+      "id": "Q105076326",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Sài Gòn"
+        },
+        "en": {
+          "language": "en",
+          "value": "Saigon"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "historical city at the center of present-day Ho Chi Minh City"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thành phố thời Pháp thuộc được thành lập năm 1877, mở rộng dưới thời Việt Nam Cộng hòa và đổi tên thành TP. Hồ Chí Minh 1976"
+        }
+      }
+    },
+    "Q131417547": {
+      "type": "item",
+      "id": "Q131417547",
+      "labels": {
+        "vi": {
+          "language": "vi",
+          "value": "Hoa Lư"
+        },
+        "en": {
+          "language": "en",
+          "value": "Hoa Lư"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "old provincial capital of Ninh Binh province, Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "thành phố tỉnh lỵ cũ thuộc tỉnh Ninh Bình"
+        }
+      }
+    },
+    "Q135026770": {
+      "type": "item",
+      "id": "Q135026770",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Saigon (ward)"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Sài Gòn"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "ward and capital of Ho Chi Minh City, Vietnam"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "phường và trung tâm hành chính của Thành phố Hồ Chí Minh"
+        }
+      }
+    },
+    "Q135651473": {
+      "type": "item",
+      "id": "Q135651473",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Ba Đình (phường)"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Ba Đình (phường)"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "ward in Ha Noi City"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "phường thuộc thành phố Hà Nội"
+        }
+      }
+    },
+    "Q135672028": {
+      "type": "item",
+      "id": "Q135672028",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Đông Anh district"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Đông Anh"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "district of Hanoi"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "huyện ngoại thành cũ thuộc thành phố Hà Nội"
+        }
+      }
+    },
+    "Q142127987": {
+      "type": "item",
+      "id": "Q142127987",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "military history museum"
+        },
+        "vi": {
+          "value": "military history museum",
+          "language": "en",
+          "for-language": "vi"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "type of military museum about military history"
+        },
+        "vi": {
+          "value": "type of military museum about military history",
+          "language": "en",
+          "for-language": "vi"
+        }
+      }
+    }
+  }
+}

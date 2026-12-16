@@ -1,0 +1,6 @@
+﻿dimension,value,count,share
+event_type,like,1500,0.15
+event_type,rating,600,0.06
+event_type,save,1200,0.12
+event_type,view,6000,0.6
+event_type,visit,700,0.07

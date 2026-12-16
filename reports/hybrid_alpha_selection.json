@@ -1,0 +1,27 @@
+{
+  "selection_split": "validation",
+  "metric": "NDCG@10",
+  "candidate_alphas": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "selected_alpha": 0.75,
+  "popularity_weight": 0.15,
+  "validation_metrics": {
+    "split": "validation",
+    "model": "hybrid_a0.75",
+    "k": 10,
+    "precision": 0.04739583333333328,
+    "recall": 0.13203951719576715,
+    "ndcg": 0.08874145817983269,
+    "map": 0.04283119468852353,
+    "intra_list_diversity": 0.6053658219713917,
+    "novelty_bits": 6.695440881338019,
+    "evaluated_users": 192,
+    "users_without_recommendations": 0,
+    "users_without_positive_ground_truth": 8,
+    "catalog_coverage": 0.9310344827586207,
+    "positive_events_excluded_seen_train_pairs": 19
+  }
+}

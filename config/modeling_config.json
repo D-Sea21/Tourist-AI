@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "temporal_cutoffs_utc": {"validation_start": "2026-07-01T00:00:00Z", "test_start": "2026-10-01T00:00:00Z"},
+  "positive_events": ["like", "save", "visit"],
+  "popularity_event_weights": {"like": 1.0, "save": 1.5, "visit": 2.0},
+  "content_feature_weights": {"text_tfidf": 0.75, "categorical_one_hot": 0.5},
+  "hybrid": {"alpha_candidates": [0.25, 0.5, 0.75], "popularity_weight": 0.15, "selection_metric": "NDCG@10"},
+  "evaluation_k": [5, 10],
+  "collaborative": {"method": "item-based cosine similarity", "implicit_matrix": "binary like/save/visit only"}
+}

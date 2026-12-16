@@ -1,0 +1,117 @@
+﻿item_id,name,category,province,region,interaction_count,unique_users,share_of_interactions
+VN0008,Rừng thông bản Áng,nature,Sơn La,Bắc,128,72,0.0128
+VN0096,Lăng Tự Đức,culture,Huế,Trung,125,68,0.0125
+VN0051,Vườn Quốc Gia Chư Mom Ray,nature,Quảng Ngãi,Trung,120,66,0.012
+VN0001,Cánh đồng Mường Than,nature,Lai Châu,Bắc,119,67,0.0119
+VN0003,Thác Tình Yêu,nature,Lào Cai,Bắc,119,68,0.0119
+VN0067,Khu di tích Truông Bồn,culture,Nghệ An,Trung,118,68,0.0118
+VN0029,Vườn quốc gia U Minh Thượng,nature,An Giang,Nam,111,60,0.0111
+VN0068,Đền Thánh Mẫu Liễu Hạnh,culture,Quảng Trị,Trung,111,59,0.0111
+VN0020,Chùa Côn Sơn,culture,Hải Phòng,Bắc,110,65,0.011
+VN0005,Vườn quốc gia Cúc Phương,nature,Ninh Bình,Bắc,108,60,0.0108
+VN0035,Sông Cái Lớn,nature,Cần Thơ,Nam,106,64,0.0106
+VN0041,Bảo tàng lịch sử Việt Nam,culture,TP. Hồ Chí Minh,Nam,104,59,0.0104
+VN0095,Thành Điện Hải,culture,Đà Nẵng,Trung,104,62,0.0104
+VN0034,Vườn quốc gia Lò Gò - Xa Mát,nature,Tây Ninh,Nam,103,62,0.0103
+VN0006,Vườn quốc gia Xuân Sơn,nature,Phú Thọ,Bắc,102,55,0.0102
+VN0055,Thác Trắng,nature,Quảng Ngãi,Trung,102,64,0.0102
+VN0113,Công viên 30/4,nature,TP. Hồ Chí Minh,Nam,102,57,0.0102
+VN0009,Thác Dải Yếm,nature,Sơn La,Bắc,101,62,0.0101
+VN0050,Suối Ba Hồ,nature,Khánh Hòa,Trung,101,57,0.0101
+VN0110,Thảo Cầm Viên Sài Gòn,nature,TP. Hồ Chí Minh,Nam,101,57,0.0101
+VN0032,Núi Bà Đen,nature,Tây Ninh,Nam,100,57,0.01
+VN0043,Miếu Bà Chúa Xứ,culture,An Giang,Nam,100,59,0.01
+VN0052,Thác Đắk Tô,nature,Quảng Ngãi,Trung,100,60,0.01
+VN0054,Vườn quốc gia Núi Chúa,nature,Khánh Hòa,Trung,100,54,0.01
+VN0070,Địa đạo Vịnh Mốc,culture,Quảng Trị,Trung,100,61,0.01
+VN0085,Bảo tàng Hà Nội,culture,Hà Nội,Bắc,100,64,0.01
+VN0010,Đỉnh Tà Xua,nature,Sơn La,Bắc,99,60,0.0099
+VN0093,Thánh địa Mỹ Sơn,culture,Đà Nẵng,Trung,99,60,0.0099
+VN0030,Sông Vàm Cỏ,nature,Tây Ninh,Nam,98,56,0.0098
+VN0087,Khu di tích Phủ Chủ tịch,culture,Hà Nội,Bắc,98,56,0.0098
+VN0019,Chùa Tam Chúc,culture,Ninh Bình,Bắc,97,56,0.0097
+VN0033,Hồ Dầu Tiếng,nature,Tây Ninh,Nam,96,55,0.0096
+VN0088,Bảo tàng Phòng không - Không quân,culture,Hà Nội,Bắc,96,56,0.0096
+VN0016,Cố đô Hoa Lư,culture,Ninh Bình,Bắc,95,57,0.0095
+VN0069,Phố cổ Hội An,culture,Đà Nẵng,Trung,95,58,0.0095
+VN0109,Bến Nhà Rồng,culture,TP. Hồ Chí Minh,Nam,95,53,0.0095
+VN0002,Hồ Thủy Điện Lai Châu,nature,Lai Châu,Bắc,94,59,0.0094
+VN0018,Làng cổ Hùng Lô,culture,Phú Thọ,Bắc,93,59,0.0093
+VN0007,Vịnh Hạ Long,nature,Quảng Ninh,Bắc,92,57,0.0092
+VN0013,Bãi biển Cồn Đen,beach,Hưng Yên,Bắc,92,61,0.0092
+VN0040,Nhà cổ Trăm Cột,culture,Tây Ninh,Nam,92,56,0.0092
+VN0098,Bảo tàng Nghệ thuật Di sản vô giá,culture,Đà Nẵng,Trung,92,53,0.0092
+VN0103,Khu du lịch Văn hóa Suối Tiên,entertainment,TP. Hồ Chí Minh,Nam,92,57,0.0092
+VN0061,Bãi tắm Quy Nhơn,beach,Gia Lai,Trung,91,55,0.0091
+VN0066,Nhà Thờ Gỗ Kon Tum,culture,Quảng Ngãi,Trung,91,54,0.0091
+VN0004,Vườn quốc gia Xuân Thủy,nature,Ninh Bình,Bắc,90,60,0.009
+VN0015,Đền Trần,culture,Ninh Bình,Bắc,90,54,0.009
+VN0053,Thác Voi,nature,Lâm Đồng,Trung,90,59,0.009
+VN0080,Phủ Chủ tịch,culture,Hà Nội,Bắc,89,56,0.0089
+VN0112,Công viên Chi Lăng,nature,TP. Hồ Chí Minh,Nam,89,56,0.0089
+VN0014,Đền Thượng,culture,Lào Cai,Bắc,88,47,0.0088
+VN0079,Cổ Loa,culture,Hà Nội,Bắc,88,52,0.0088
+VN0108,Bảo tàng Lịch sử Thành phố Hồ Chí Minh,culture,TP. Hồ Chí Minh,Nam,88,52,0.0088
+VN0031,Biển Hồ Bể,nature,Cần Thơ,Nam,87,52,0.0087
+VN0044,Khu lăng mộ cụ Nguyễn Đình Chiểu,culture,Vĩnh Long,Nam,87,55,0.0087
+VN0073,Bảo tàng cà phê Thế giới,food,Đắk Lắk,Trung,87,52,0.0087
+VN0091,Bắc Bộ phủ,culture,Hà Nội,Bắc,87,53,0.0087
+VN0012,Bãi biển Đồng Châu,beach,Hưng Yên,Bắc,86,49,0.0086
+VN0058,Bãi biển An Bàng,beach,Đà Nẵng,Trung,86,48,0.0086
+VN0059,Bãi biển Mỹ Khê,beach,Quảng Ngãi,Trung,86,51,0.0086
+VN0039,Bãi biển Ba Động,beach,Vĩnh Long,Nam,85,49,0.0085
+VN0056,Ruộng bậc thang Pù Luông,nature,Thanh Hóa,Trung,84,54,0.0084
+VN0078,Hoàng thành Thăng Long,culture,Hà Nội,Bắc,84,50,0.0084
+VN0089,Đại La,culture,Hà Nội,Bắc,84,48,0.0084
+VN0097,Hoàng thành Huế,culture,Huế,Trung,84,48,0.0084
+VN0028,Đảo Phú Quốc,nature,An Giang,Nam,83,56,0.0083
+VN0063,Biển Hồ,beach,Gia Lai,Trung,83,48,0.0083
+VN0090,Bảo tàng Phụ nữ Việt Nam,culture,Hà Nội,Bắc,83,51,0.0083
+VN0106,Bảo tàng Thành phố Hồ Chí Minh,culture,TP. Hồ Chí Minh,Nam,83,53,0.0083
+VN0111,Công viên Tao Đàn,nature,TP. Hồ Chí Minh,Nam,83,56,0.0083
+VN0021,Chùa Chuông,culture,Hưng Yên,Bắc,82,51,0.0082
+VN0042,Địa đạo Củ Chi,culture,TP. Hồ Chí Minh,Nam,82,53,0.0082
+VN0086,Bảo tàng Mỹ thuật Việt Nam,culture,Hà Nội,Bắc,82,52,0.0082
+VN0105,Bảo tàng Chứng tích chiến tranh,culture,TP. Hồ Chí Minh,Nam,82,53,0.0082
+VN0071,Lăng Khải Định,culture,Huế,Trung,81,53,0.0081
+VN0074,VinWonders Nha Trang,entertainment,Khánh Hòa,Trung,81,55,0.0081
+VN0102,Công viên Văn hoá Đầm Sen,entertainment,TP. Hồ Chí Minh,Nam,81,48,0.0081
+VN0045,Công viên giải trí Vinpearl Hậu Giang,entertainment,Cần Thơ,Nam,80,52,0.008
+VN0046,Chùa Láng Cát,spiritual,An Giang,Nam,80,46,0.008
+VN0038,Biển Bạc Liêu,beach,Cà Mau,Nam,79,48,0.0079
+VN0075,Thiền Viện Trúc Lâm,spiritual,Lâm Đồng,Trung,79,42,0.0079
+VN0101,Nhà hát Sài Gòn,entertainment,TP. Hồ Chí Minh,Nam,79,47,0.0079
+VN0104,Nhà hát Bến Thành,entertainment,TP. Hồ Chí Minh,Nam,78,46,0.0078
+VN0048,Chùa Dơi,spiritual,Cần Thơ,Nam,77,49,0.0077
+VN0076,Chùa Thiên Mụ,spiritual,Huế,Trung,77,46,0.0077
+VN0064,Biển Thiên Cầm,beach,Hà Tĩnh,Trung,76,44,0.0076
+VN0072,Lăng Minh Mạng,culture,Huế,Trung,76,42,0.0076
+VN0083,Bảo tàng Hồ Chí Minh,culture,Hà Nội,Bắc,76,45,0.0076
+VN0060,Bãi biển Cửa Tùng,beach,Quảng Trị,Trung,75,49,0.0075
+VN0092,Công viên nước Hồ Thủy Tiên,entertainment,Huế,Trung,75,47,0.0075
+VN0107,Dinh Độc Lập,culture,TP. Hồ Chí Minh,Nam,75,45,0.0075
+VN0024,Nhà thờ Phú Nhai,spiritual,Ninh Bình,Bắc,74,47,0.0074
+VN0094,Kinh thành Huế,culture,Huế,Trung,74,44,0.0074
+VN0057,Bãi biển Cửa Lò,beach,Nghệ An,Trung,72,42,0.0072
+VN0065,Thành cổ Diên Khánh,culture,Khánh Hòa,Trung,72,40,0.0072
+VN0099,Chùa Cầu,spiritual,Đà Nẵng,Trung,72,41,0.0072
+VN0100,Nhà thờ Núi,spiritual,Khánh Hòa,Trung,71,42,0.0071
+VN0062,Biển Kỳ Co,beach,Gia Lai,Trung,69,45,0.0069
+VN0081,Bảo tàng Dân tộc học Việt Nam,culture,Hà Nội,Bắc,69,46,0.0069
+VN0082,Bảo tàng Lịch sử Quân sự Việt Nam,culture,Hà Nội,Bắc,69,43,0.0069
+VN0084,Văn Miếu – Quốc Tử Giám,culture,Hà Nội,Bắc,69,41,0.0069
+VN0077,Nhà hát Lớn Hà Nội,entertainment,Hà Nội,Bắc,66,42,0.0066
+VN0115,Chùa Xá Lợi,spiritual,TP. Hồ Chí Minh,Nam,66,42,0.0066
+VN0023,Chùa Tiên,spiritual,Lạng Sơn,Bắc,64,38,0.0064
+VN0025,Chùa Keo,spiritual,Hưng Yên,Bắc,63,38,0.0063
+VN0037,Biển Tân Thành,beach,Đồng Tháp,Nam,63,41,0.0063
+VN0017,Đền Hùng,culture,Phú Thọ,Bắc,62,45,0.0062
+VN0027,Chùa cổ Bồ Đà,spiritual,Bắc Ninh,Bắc,62,37,0.0062
+VN0022,Công viên Hạ Long,entertainment,Quảng Ninh,Bắc,60,39,0.006
+VN0047,Chùa Tôn Thạnh,spiritual,Tây Ninh,Nam,60,35,0.006
+VN0114,Nhà thờ Đức Bà Sài Gòn,spiritual,TP. Hồ Chí Minh,Nam,59,35,0.0059
+VN0036,Biển Mũi Nai,beach,An Giang,Nam,57,36,0.0057
+VN0116,Chùa Giác Lâm,spiritual,TP. Hồ Chí Minh,Nam,56,35,0.0056
+VN0011,Biển Bãi Cháy,beach,Quảng Ninh,Bắc,55,35,0.0055
+VN0049,Chùa Linh Thứu,spiritual,Đồng Tháp,Nam,53,34,0.0053
+VN0026,Nhà thờ Bác Trạch,spiritual,Hưng Yên,Bắc,44,30,0.0044

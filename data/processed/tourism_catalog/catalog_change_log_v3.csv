@@ -1,0 +1,117 @@
+﻿change_id,item_id,change_type,old_value,new_value,source_id,changed_at,reason
+CHG-VN0001,VN0001,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0002,VN0002,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0003,VN0003,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0004,VN0004,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0005,VN0005,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0006,VN0006,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0007,VN0007,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0008,VN0008,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0009,VN0009,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0010,VN0010,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0011,VN0011,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0012,VN0012,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0013,VN0013,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0014,VN0014,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0015,VN0015,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0016,VN0016,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0017,VN0017,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0018,VN0018,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0019,VN0019,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0020,VN0020,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0021,VN0021,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0022,VN0022,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0023,VN0023,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0024,VN0024,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0025,VN0025,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0026,VN0026,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0027,VN0027,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0028,VN0028,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0029,VN0029,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0030,VN0030,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0031,VN0031,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0032,VN0032,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0033,VN0033,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0034,VN0034,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0035,VN0035,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0036,VN0036,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0037,VN0037,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0038,VN0038,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0039,VN0039,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0040,VN0040,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0041,VN0041,flagged_conflict,seed_unverified,conflicting_evidence,SRC_WIKIDATA,2026-12-02,Exact name but province differs; retained pending manual decision.
+CHG-VN0042,VN0042,metadata_enriched,no QID/verified coordinates,Q192721,SRC_WIKIDATA,2026-12-02,Exact name and province match; v1/v2 retained unchanged.
+CHG-VN0043,VN0043,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0044,VN0044,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0045,VN0045,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0046,VN0046,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0047,VN0047,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0048,VN0048,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0049,VN0049,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0050,VN0050,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0051,VN0051,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0052,VN0052,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0053,VN0053,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0054,VN0054,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0055,VN0055,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0056,VN0056,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0057,VN0057,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0058,VN0058,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0059,VN0059,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0060,VN0060,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0061,VN0061,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0062,VN0062,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0063,VN0063,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0064,VN0064,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0065,VN0065,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0066,VN0066,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0067,VN0067,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0068,VN0068,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0069,VN0069,metadata_enriched,no QID/verified coordinates,Q5965459,SRC_WIKIDATA,2026-12-02,Exact name and province match; v1/v2 retained unchanged.
+CHG-VN0070,VN0070,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0071,VN0071,metadata_enriched,no QID/verified coordinates,Q7818621,SRC_WIKIDATA,2026-12-02,Exact name and province match; v1/v2 retained unchanged.
+CHG-VN0072,VN0072,metadata_enriched,no QID/verified coordinates,Q7481070,SRC_WIKIDATA,2026-12-02,Exact name and province match; v1/v2 retained unchanged.
+CHG-VN0073,VN0073,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0074,VN0074,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0075,VN0075,retained,v2 row,retained,SRC_GITHUB_VNTRAVEL_2026,2026-12-02,No supported change; seed row preserved.
+CHG-VN0076,VN0076,metadata_enriched,no QID/verified coordinates,Q975568,SRC_WIKIDATA,2026-12-02,Exact name and province match; v1/v2 retained unchanged.
+CHG-VN0077,VN0077,added,,Nhà hát Lớn Hà Nội,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0078,VN0078,added,,Hoàng thành Thăng Long,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0079,VN0079,added,,Cổ Loa,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0080,VN0080,added,,Phủ Chủ tịch,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0081,VN0081,added,,Bảo tàng Dân tộc học Việt Nam,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0082,VN0082,added,,Bảo tàng Lịch sử Quân sự Việt Nam,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0083,VN0083,added,,Bảo tàng Hồ Chí Minh,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0084,VN0084,added,,Văn Miếu – Quốc Tử Giám,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0085,VN0085,added,,Bảo tàng Hà Nội,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0086,VN0086,added,,Bảo tàng Mỹ thuật Việt Nam,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0087,VN0087,added,,Khu di tích Phủ Chủ tịch,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0088,VN0088,added,,Bảo tàng Phòng không - Không quân,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0089,VN0089,added,,Đại La,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0090,VN0090,added,,Bảo tàng Phụ nữ Việt Nam,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0091,VN0091,added,,Bắc Bộ phủ,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0092,VN0092,added,,Công viên nước Hồ Thủy Tiên,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0093,VN0093,added,,Thánh địa Mỹ Sơn,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0094,VN0094,added,,Kinh thành Huế,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0095,VN0095,added,,Thành Điện Hải,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0096,VN0096,added,,Lăng Tự Đức,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0097,VN0097,added,,Hoàng thành Huế,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0098,VN0098,added,,Bảo tàng Nghệ thuật Di sản vô giá,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0099,VN0099,added,,Chùa Cầu,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0100,VN0100,added,,Nhà thờ Núi,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0101,VN0101,added,,Nhà hát Sài Gòn,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0102,VN0102,added,,Công viên Văn hoá Đầm Sen,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0103,VN0103,added,,Khu du lịch Văn hóa Suối Tiên,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0104,VN0104,added,,Nhà hát Bến Thành,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0105,VN0105,added,,Bảo tàng Chứng tích chiến tranh,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0106,VN0106,added,,Bảo tàng Thành phố Hồ Chí Minh,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0107,VN0107,added,,Dinh Độc Lập,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0108,VN0108,added,,Bảo tàng Lịch sử Thành phố Hồ Chí Minh,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0109,VN0109,added,,Bến Nhà Rồng,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0110,VN0110,added,,Thảo Cầm Viên Sài Gòn,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0111,VN0111,added,,Công viên Tao Đàn,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0112,VN0112,added,,Công viên Chi Lăng,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0113,VN0113,added,,Công viên 30/4,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0114,VN0114,added,,Nhà thờ Đức Bà Sài Gòn,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0115,VN0115,added,,Chùa Xá Lợi,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."
+CHG-VN0116,VN0116,added,,Chùa Giác Lâm,SRC_AUDIALA_PLACES|SRC_WIKIDATA,2026-12-02,"Accepted candidate with exact QID, reviewed P31/P279, and unique current province from P131 chain; included while regional quota had room."

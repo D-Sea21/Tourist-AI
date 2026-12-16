@@ -1,0 +1,117 @@
+﻿item_id,category,province,region,tags,price_available,price_value,price_status,price_source_url,price_source_type,price_effective_from,price_confidence,duration_available,coordinates_available,verification_status
+VN0001,nature,Lai Châu,Bắc,"cánh đồng, chụp ảnh, tham quan",False,,unknown,,,,,False,False,needs_review
+VN0002,nature,Lai Châu,Bắc,"hồ thủy điện, tham quan, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0003,nature,Lào Cai,Bắc,"thác, suối, tham quan, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0004,nature,Ninh Bình,Bắc,"rừng, tham quan, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0005,nature,Ninh Bình,Bắc,"rừng, tham quan, chụp ảnh",True,60000.0,official_source_dated,https://dulichninhbinh.com.vn/index.php/item/3525,official_tourism_authority,2026-02-27,high,False,False,needs_review
+VN0006,nature,Phú Thọ,Bắc,"rừng, tham quan, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0007,nature,Quảng Ninh,Bắc,"UNESCO, đảo, hang động, đảo đá",False,,unknown,,,,,False,False,needs_review
+VN0008,nature,Sơn La,Bắc,"rừng, thông, cắm trại, bản Áng",False,,unknown,,,,,False,False,needs_review
+VN0009,nature,Sơn La,Bắc,"dòng chảy, thác",False,,unknown,,,,,False,False,needs_review
+VN0010,nature,Sơn La,Bắc,"đỉnh, ruộng bậc thang, mây trời",False,,unknown,,,,,False,False,needs_review
+VN0011,beach,Quảng Ninh,Bắc,"Bãi biển, tắm biển, dù bay, nhà phao",False,,unknown,,,,,False,False,needs_review
+VN0012,beach,Hưng Yên,Bắc,"hoang sơ, cò, quý hiếm",False,,unknown,,,,,False,False,needs_review
+VN0013,beach,Hưng Yên,Bắc,"biển, hoang sơ, cát trắng, quyến rũ",False,,unknown,,,,,False,False,needs_review
+VN0014,culture,Lào Cai,Bắc,"đền, tham quan, chụp ảnh, lịch sử",False,,unknown,,,,,False,False,needs_review
+VN0015,culture,Ninh Bình,Bắc,"đền, tham quan, chụp ảnh, lịch sử",False,,unknown,,,,,False,False,needs_review
+VN0016,culture,Ninh Bình,Bắc,"lịch sử, tham quan, di tích, văn hóa",True,20000.0,official_source_dated,https://dulichninhbinh.com.vn/index.php/item/3525,official_tourism_authority,2026-02-27,high,False,False,needs_review
+VN0017,culture,Phú Thọ,Bắc,"đền, tham quan, chụp ảnh, lịch sử",False,,unknown,,,,,False,False,needs_review
+VN0018,culture,Phú Thọ,Bắc,"làng cổ, tham quan, lịch sử, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0019,culture,Ninh Bình,Bắc,"di sản, lịch sử, văn hóa",False,,unknown,,,,,False,False,needs_review
+VN0020,culture,Hải Phòng,Bắc,"lịch sử, văn hóa, khám phá",False,,unknown,,,,,False,False,needs_review
+VN0021,culture,Hưng Yên,Bắc,"lịch sử, văn hóa, khám phá",False,,unknown,,,,,False,False,needs_review
+VN0022,entertainment,Quảng Ninh,Bắc,"công viên, náo nhiệt, giải trí",False,,unknown,,,,,False,False,needs_review
+VN0023,spiritual,Lạng Sơn,Bắc,"chùa, tham quan, văn hóa",False,,unknown,,,,,False,False,needs_review
+VN0024,spiritual,Ninh Bình,Bắc,"nhà thờ, tham quan, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0025,spiritual,Hưng Yên,Bắc,"chùa, cổ kín",False,,unknown,,,,,False,False,needs_review
+VN0026,spiritual,Hưng Yên,Bắc,"nhà thờ, lớn nhất, Roman",False,,unknown,,,,,False,False,needs_review
+VN0027,spiritual,Bắc Ninh,Bắc,,False,,unknown,,,,,False,False,needs_review
+VN0028,nature,An Giang,Nam,"đảo, biển, chụp ảnh, nghĩ dưỡng, vui chơi, ăn uống",False,,unknown,,,,,False,False,needs_review
+VN0029,nature,An Giang,Nam,"rừng, tham quan, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0030,nature,Tây Ninh,Nam,"sông, tham quan, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0031,nature,Cần Thơ,Nam,"xâm lấn, hồ trũng, cát trắng, hoang sơ, bình yên",False,,unknown,,,,,False,False,needs_review
+VN0032,nature,Tây Ninh,Nam,"nóc nhà, cáp treo, núi",False,,unknown,,,,,False,False,needs_review
+VN0033,nature,Tây Ninh,Nam,"thiên nhiên, cung cấp nước, ghềnh đá, ốc đảo",False,,unknown,,,,,False,False,needs_review
+VN0034,nature,Tây Ninh,Nam,"dđộng vật, thực vật, quý hiếm, xuyên rừng",False,,unknown,,,,,False,False,needs_review
+VN0035,nature,Cần Thơ,Nam,"bảo tồn, động vật, thực vật",False,,unknown,,,,,False,False,needs_review
+VN0036,beach,An Giang,Nam,"biển, vui chơi, chụp ảnh, nghĩ dưỡng",False,,unknown,,,,,False,False,needs_review
+VN0037,beach,Đồng Tháp,Nam,"bãi biển, xanh làm",False,,unknown,,,,,False,False,needs_review
+VN0038,beach,Cà Mau,Nam,,False,,unknown,,,,,False,False,needs_review
+VN0039,beach,Vĩnh Long,Nam,,False,,unknown,,,,,False,False,needs_review
+VN0040,culture,Tây Ninh,Nam,"tham quan, chụp ảnh, văn hóa, di tích",False,,unknown,,,,,False,False,needs_review
+VN0041,culture,TP. Hồ Chí Minh,Nam,"lịch sử, bảo tồn, cổ vật, Á - Âu",False,,unknown,,,,,False,False,conflicting_evidence
+VN0042,culture,TP. Hồ Chí Minh,Nam,"di tích, lịch sử, mô hình, ấn tượng",False,,unknown,,,,,False,False,partially_verified
+VN0043,culture,An Giang,Nam,,False,,unknown,,,,,False,False,needs_review
+VN0044,culture,Vĩnh Long,Nam,,False,,unknown,,,,,False,False,needs_review
+VN0045,entertainment,Cần Thơ,Nam,"địa danh nổi tiếng, biểu tượng",False,,unknown,,,,,False,False,needs_review
+VN0046,spiritual,An Giang,Nam,"chùa, tham quan, văn hóa",False,,unknown,,,,,False,False,needs_review
+VN0047,spiritual,Tây Ninh,Nam,"chùa, tham quan, văn hóa",False,,unknown,,,,,False,False,needs_review
+VN0048,spiritual,Cần Thơ,Nam,"chùa, Phật giáo, con dơi",False,,unknown,,,,,False,False,needs_review
+VN0049,spiritual,Đồng Tháp,Nam,"lịch sử, Gia Long, chùa",False,,unknown,,,,,False,False,needs_review
+VN0050,nature,Khánh Hòa,Trung,"suối, chụp ảnh, vui chơi",False,,unknown,,,,,False,False,needs_review
+VN0051,nature,Quảng Ngãi,Trung,"rừng, tham quan, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0052,nature,Quảng Ngãi,Trung,"thác, suối, tham quan, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0053,nature,Lâm Đồng,Trung,"thác, suối, tham quan, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0054,nature,Khánh Hòa,Trung,"rừng, tham quan, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0055,nature,Quảng Ngãi,Trung,"rừng núi, hoang sơ, thác, cây cối, sông",False,,unknown,,,,,False,False,needs_review
+VN0056,nature,Thanh Hóa,Trung,ruộng bậc thang,False,,unknown,,,,,False,False,needs_review
+VN0057,beach,Nghệ An,Trung,"biển, vui chơi, chụp ảnh, nghĩ dưỡng",False,,unknown,,,,,False,False,needs_review
+VN0058,beach,Đà Nẵng,Trung,"biển, cát vàng, mát mẻ, yên bình, hoang sơ",False,,unknown,,,,,False,False,needs_review
+VN0059,beach,Quảng Ngãi,Trung,"biển, quyến rũ, kì nghỉ, khách sạn, trắng phao",False,,unknown,,,,,False,False,needs_review
+VN0060,beach,Quảng Trị,Trung,"Bãi biển, biển xanh, cát trắng, tĩnh lặng",False,,unknown,,,,,False,False,needs_review
+VN0061,beach,Gia Lai,Trung,,False,,unknown,,,,,False,False,needs_review
+VN0062,beach,Gia Lai,Trung,,False,,unknown,,,,,False,False,needs_review
+VN0063,beach,Gia Lai,Trung,"di sản, lịch sử, văn hóa",False,,unknown,,,,,False,False,needs_review
+VN0064,beach,Hà Tĩnh,Trung,"thiên nhiên, du lịch, hòa bình",False,,unknown,,,,,False,False,needs_review
+VN0065,culture,Khánh Hòa,Trung,"tham quan, di tích, lịch sử, chụp ảnh, văn hóa",False,,unknown,,,,,False,False,needs_review
+VN0066,culture,Quảng Ngãi,Trung,"tôn giáo, tham quan, chụp ảnh, văn hóa",False,,unknown,,,,,False,False,needs_review
+VN0067,culture,Nghệ An,Trung,"lịch sử, tham quan, di tích, văn hóa",False,,unknown,,,,,False,False,needs_review
+VN0068,culture,Quảng Trị,Trung,"đền, tham quan, chụp ảnh, lịch sử",False,,unknown,,,,,False,False,needs_review
+VN0069,culture,Đà Nẵng,Trung,"cổ kính, ngối đá, tường vàng, đường nhỏ hẹp, sông Hoài",True,120000.0,official_source_dated,https://www.hoianworldheritage.org.vn/vi/news/Du-lich-Hoi-An/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-hanh-trinh-cham-ve-nguyen-ban-giua-long-di-san-3033.hwh,official_managing_body,2026-03-16,high,False,False,partially_verified
+VN0070,culture,Quảng Trị,Trung,"sâu, lòng đất, kháng chiến",False,,unknown,,,,,False,False,needs_review
+VN0071,culture,Huế,Trung,"thời Nguyễn, tạo hình, sành sứ, thủy tinh",False,,unknown,,,,,False,True,partially_verified
+VN0072,culture,Huế,Trung,"Cẩm Khê, nghìn thợ",False,,unknown,,,,,False,True,partially_verified
+VN0073,food,Đắk Lắk,Trung,"thư giãn, yên bình, du lịch sinh thái",False,,unknown,,,,,False,False,needs_review
+VN0074,entertainment,Khánh Hòa,Trung,"công viên, vui chơi, giải trí, chụp ảnh",False,,unknown,,,,,False,False,needs_review
+VN0075,spiritual,Lâm Đồng,Trung,"chùa, tham quan, văn hóa",False,,unknown,,,,,False,False,needs_review
+VN0076,spiritual,Huế,Trung,"chùa, cổ kính, Linh Mụ, lâu đời, đặc trưng",False,,unknown,,,,,False,True,partially_verified
+VN0077,entertainment,Hà Nội,Bắc,,False,,unknown,,,,,False,True,partially_verified
+VN0078,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,True,partially_verified
+VN0079,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,True,partially_verified
+VN0080,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,True,partially_verified
+VN0081,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,False,partially_verified
+VN0082,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,False,partially_verified
+VN0083,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,True,partially_verified
+VN0084,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,True,partially_verified
+VN0085,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,True,partially_verified
+VN0086,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,False,partially_verified
+VN0087,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,False,partially_verified
+VN0088,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,True,partially_verified
+VN0089,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,False,partially_verified
+VN0090,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,True,partially_verified
+VN0091,culture,Hà Nội,Bắc,,False,,unknown,,,,,False,False,partially_verified
+VN0092,entertainment,Huế,Trung,,False,,unknown,,,,,False,False,partially_verified
+VN0093,culture,Đà Nẵng,Trung,,False,,unknown,,,,,False,False,partially_verified
+VN0094,culture,Huế,Trung,,False,,unknown,,,,,False,True,partially_verified
+VN0095,culture,Đà Nẵng,Trung,,False,,unknown,,,,,False,False,partially_verified
+VN0096,culture,Huế,Trung,,False,,unknown,,,,,False,True,partially_verified
+VN0097,culture,Huế,Trung,,False,,unknown,,,,,False,False,partially_verified
+VN0098,culture,Đà Nẵng,Trung,,False,,unknown,,,,,False,False,partially_verified
+VN0099,spiritual,Đà Nẵng,Trung,,False,,unknown,,,,,False,True,partially_verified
+VN0100,spiritual,Khánh Hòa,Trung,,False,,unknown,,,,,False,True,partially_verified
+VN0101,entertainment,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,False,partially_verified
+VN0102,entertainment,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,True,partially_verified
+VN0103,entertainment,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,True,partially_verified
+VN0104,entertainment,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,False,partially_verified
+VN0105,culture,TP. Hồ Chí Minh,Nam,,False,,known_but_not_current_eligible,https://daytripsvietnam.com/guides/vietnam-entrance-fee-index-2026/,open_secondary_index,,medium,False,True,partially_verified
+VN0106,culture,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,True,partially_verified
+VN0107,culture,TP. Hồ Chí Minh,Nam,,False,,known_but_not_current_eligible,https://daytripsvietnam.com/guides/vietnam-entrance-fee-index-2026/,open_secondary_index,,medium,False,True,partially_verified
+VN0108,culture,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,False,partially_verified
+VN0109,culture,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,True,partially_verified
+VN0110,nature,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,True,partially_verified
+VN0111,nature,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,True,partially_verified
+VN0112,nature,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,False,partially_verified
+VN0113,nature,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,False,partially_verified
+VN0114,spiritual,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,True,partially_verified
+VN0115,spiritual,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,True,partially_verified
+VN0116,spiritual,TP. Hồ Chí Minh,Nam,,False,,unknown,,,,,False,True,partially_verified

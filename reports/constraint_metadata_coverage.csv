@@ -1,0 +1,6 @@
+﻿constraint_field,catalog_items,items_with_value,coverage,constraint_evaluated,reason
+price_min,116,0,0.0,False,time-varying/current metadata lacks complete point-in-time availability proof
+ticket_price_min,116,5,0.04310344827586207,False,time-varying/current metadata lacks complete point-in-time availability proof
+duration_min,116,0,0.0,False,metadata coverage recorded; no user constraint policy defined
+duration_max,116,0,0.0,False,metadata coverage recorded; no user constraint policy defined
+opening_hours,116,0,0.0,False,time-varying/current metadata lacks complete point-in-time availability proof
