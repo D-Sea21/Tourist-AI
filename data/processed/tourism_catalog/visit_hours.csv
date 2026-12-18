@@ -1,0 +1,4 @@
+item_id,weekdays,opens,closes,last_entry,effective_from,source_url,note
+VN0081,1|2|3|4|5|6,08:30,17:30,,,https://www.vme.org.vn/vi/p/thoi-gian-mo-cua-22930.html,Đóng cửa dịp Tết Nguyên đán. Kiểm tra lại lịch nghỉ trước khi đi.
+VN0105,0|1|2|3|4|5|6,07:30,17:30,17:00,2026-10-01,https://ticket.baotangchungtichchientranh.vn/terms-and-conditions.html,
+VN0107,0|1|2|3|4|5|6,07:00,18:00,,2025-08-01,https://dinhdoclap.gov.vn/gio-tham-quan/,Khung giờ theo cổng 135 Nam Kỳ Khởi Nghĩa. Có thể thay đổi khi có thông báo đặc biệt.

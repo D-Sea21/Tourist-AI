@@ -10,6 +10,7 @@ from sklearn.preprocessing import normalize
 
 from src.features.item_features import build_item_features
 from src.recommenders.models import RecommenderSet
+from src.demo.visit_time import VisitWindow
 
 ROOT = Path(__file__).resolve().parents[2]
 POSITIVE = {"like", "save", "visit"}
@@ -52,6 +53,9 @@ class DemoEngine:
         overlay_path = self.root / "data/processed/tourism_catalog/metadata_overlay_v5.csv"
         self.metadata_overlay = read_csv(overlay_path) if overlay_path.exists() else []
         self.metadata_by_id = {row["item_id"]: row for row in self.metadata_overlay}
+        hours_path = self.root / "data/processed/tourism_catalog/visit_hours.csv"
+        hours = read_csv(hours_path) if hours_path.exists() else []
+        self.visit_hours = {row["item_id"]: row for row in hours}
         self.sources = read_csv(self.root / "data/processed/tourism_catalog/item_sources_v4.csv")
         self.users = read_csv(self.root / "data/processed/synthetic_v2/users.csv")
         # The production demo ranking reads only the designated training split.
@@ -139,7 +143,8 @@ class DemoEngine:
     def recommend(self, *, categories: list[str] | None = None, region: str | None = None,
                   province: str | None = None, budget_max: float | None = None,
                   strict_budget: bool = False, user_id: str | None = None,
-                  protocol: str = "B", limit: int = 10, sort_by: str = "score") -> dict[str, Any]:
+                  protocol: str = "B", limit: int = 10, sort_by: str = "score",
+                  visit_window: VisitWindow | None = None, include_unknown_hours: bool = False) -> dict[str, Any]:
         """Recommend from train-only history or explicit new-user profile."""
         categories = categories or []
         fallback = False; fallback_reason = ""
@@ -159,6 +164,19 @@ class DemoEngine:
                 scores = self.models.popularity.copy(); method = "Popularity"
                 fallback = True; fallback_reason = "Chưa đủ thông tin về loại hình du lịch hoặc khu vực bạn quan tâm."
         candidates, filter_counts = self._candidate_filter(user_id, protocol, region, province, categories, budget_max, strict_budget)
+        time_matches = {}
+        if visit_window is not None:
+            filter_counts.update(time_no_fit=0, time_unknown_excluded=0)
+            for index in candidates:
+                hours = self.visit_hours.get(self.catalog[index]["item_id"])
+                match = visit_window.match(hours)
+                if match["status"] == "no_fit":
+                    filter_counts["time_no_fit"] += 1
+                elif match["status"] == "unknown" and not include_unknown_hours:
+                    filter_counts["time_unknown_excluded"] += 1
+                else:
+                    time_matches[index] = match
+            candidates = list(time_matches)
         scored = [(i, float(scores[i])) for i in candidates]
         if sort_by == "name":
             scored.sort(key=lambda x: ((self.catalog[x[0]].get("name") or "").casefold(), self.catalog[x[0]]["item_id"]))
@@ -172,6 +190,8 @@ class DemoEngine:
             scored.sort(key=price_order)
         else:
             scored.sort(key=lambda x: (-x[1], self.catalog[x[0]]["item_id"]))
+        if visit_window is not None:
+            scored.sort(key=lambda row: time_matches[row[0]]["status"] == "unknown")
         selected = scored[:max(1, min(int(limit), 50))]
         results = []
         liked_categories = set()
@@ -193,9 +213,11 @@ class DemoEngine:
             if fallback:
                 reason.append("Xếp hạng theo số lượt thích, lưu và ghé thăm trong tập huấn luyện")
             results.append({"rank": rank, "score": score, "item": item, "reason": reason,
-                            "price": price_status(item, self.metadata_by_id.get(item["item_id"]))})
+                            "price": price_status(item, self.metadata_by_id.get(item["item_id"])),
+                            "visit_time": time_matches.get(index)})
         duration_known = self.duration_metadata_count
         return {"results": results, "method": method, "fallback": fallback, "fallback_reason": fallback_reason,
                 "candidate_count": len(candidates), "filter_counts": filter_counts,
                 "duration_metadata_count": duration_known, "budget_max": budget_max,
-                "strict_budget": strict_budget, "protocol": protocol, "sort_by": sort_by}
+                "strict_budget": strict_budget, "protocol": protocol, "sort_by": sort_by,
+                "visit_window": visit_window}

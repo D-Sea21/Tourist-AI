@@ -1,12 +1,13 @@
 """Streamlit entry point for the academic Vietnam Tourism Recommender demo."""
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, time
 
 import streamlit as st
 
 from src.demo.display_copy import ITEM_NAMES, display_description
 from src.demo.engine import DemoEngine, REGION_MAP
+from src.demo.visit_time import VisitWindow
 
 st.set_page_config(page_title="Vietnam Tourism Recommender", page_icon="🧭", layout="wide")
 
@@ -81,13 +82,17 @@ with st.sidebar:
 
         budget_enabled = st.checkbox("Giới hạn ngân sách vé mỗi người")
         budget = st.number_input("Ngân sách tối đa (VND)", min_value=0, max_value=100_000_000,
-                                 value=1_000_000, step=100_000, disabled=not budget_enabled)
+                                 value=1_000_000, step=10_000)
         strict_budget = st.checkbox("Chỉ hiện địa điểm có giá đã kiểm tra và trong ngân sách",
-                                    disabled=not budget_enabled,
-                                    help="Ứng dụng dùng giá vé tham khảo đã ghi nhận. Hãy kiểm tra lại giá trước ngày đi.")
-        duration_enabled = st.checkbox("Nhập số ngày đi")
-        duration = st.number_input("Số ngày", min_value=1, max_value=60, value=3,
-                                    step=1, disabled=not duration_enabled)
+                                    help="Áp dụng khi bật giới hạn ngân sách. Hãy kiểm tra lại giá vé trước ngày đi.")
+        with st.expander("Thời gian tham quan"):
+            time_enabled = st.checkbox("Lọc theo ngày và khung giờ")
+            visit_day = st.date_input("Ngày tham quan", format="DD/MM/YYYY")
+            visit_start = st.time_input("Có thể bắt đầu từ", value=time(8))
+            visit_end = st.time_input("Cần kết thúc trước hoặc đúng", value=time(17))
+            visit_minutes = st.number_input("Số phút muốn dành cho mỗi địa điểm", min_value=5,
+                                            max_value=720, value=60, step=5)
+            include_unknown_hours = st.checkbox("Hiển thị thêm địa điểm chưa đủ thông tin giờ mở cửa")
         user_mode = st.radio("Chế độ gợi ý", ["Người dùng mới", USER_WITH_HISTORY])
         user_id = None
         if user_mode == USER_WITH_HISTORY:
@@ -104,33 +109,38 @@ with st.sidebar:
 
         submitted = st.form_submit_button("Tìm gợi ý", type="primary", use_container_width=True)
 
+result = st.session_state.get("recommendation")
 if submitted:
     protocol = "A" if protocol_label.startswith("A") else "B"
     sort_by = SORT_OPTIONS[sort_label]
-    with st.spinner("Đang chọn và xếp hạng các địa điểm…"):
-        result = engine.recommend(
-            categories=categories, region=region_value, province=province_value,
-            budget_max=float(budget) if budget_enabled else None,
-            strict_budget=bool(strict_budget and budget_enabled), user_id=user_id,
-            protocol=protocol, limit=limit, sort_by=sort_by,
-        )
-    result["duration_enabled"] = bool(duration_enabled)
-    result["duration"] = duration
-    result["budget_enabled"] = bool(budget_enabled)
-    st.session_state["recommendation"] = result
-else:
-    result = st.session_state.get("recommendation")
-    if result is not None:
-        duration_enabled = result["duration_enabled"]
-        duration = result["duration"]
-        budget_enabled = result["budget_enabled"]
+    try:
+        visit_window = VisitWindow(visit_day, visit_start, visit_end, int(visit_minutes)) if time_enabled else None
+    except ValueError as exc:
+        st.warning(str(exc))
+        st.session_state.pop("recommendation", None)
+        result = None
+    else:
+        with st.spinner("Đang chọn và xếp hạng các địa điểm…"):
+            result = engine.recommend(
+                categories=categories, region=region_value, province=province_value,
+                budget_max=float(budget) if budget_enabled else None,
+                strict_budget=bool(strict_budget and budget_enabled), user_id=user_id,
+                protocol=protocol, limit=limit, sort_by=sort_by,
+                visit_window=visit_window, include_unknown_hours=include_unknown_hours,
+            )
+        st.session_state["recommendation"] = result
 
-submitted = submitted or result is not None
-if submitted and duration_enabled:
-    st.info(f"Bạn đã chọn chuyến đi {duration} ngày. Ứng dụng chưa hỗ trợ lọc địa điểm theo số ngày đi.")
-
-if submitted:
+if result is not None:
     st.subheader("Gợi ý cho chuyến đi của bạn")
+    window = result.get("visit_window")
+    if window is not None:
+        counts = result["filter_counts"]
+        st.caption(
+            f"Ngày {window.day:%d/%m/%Y} · {window.start:%H:%M}–{window.end:%H:%M} (giờ Việt Nam) · "
+            f"{window.minutes} phút mỗi địa điểm. "
+            f"Đã loại {counts['time_no_fit']} địa điểm ngoài khung giờ "
+            f"và {counts['time_unknown_excluded']} địa điểm chưa đủ thông tin."
+        )
     sort_names = {"score": "điểm xếp hạng", "name": "tên địa điểm", "price": "giá đã kiểm tra, từ thấp đến cao"}
     method = {
         "Popularity": "Mức độ phổ biến",
@@ -144,7 +154,7 @@ if submitted:
     if result["fallback"]:
         st.info(f"{result['fallback_reason']} Gợi ý dựa trên số lượt thích, lưu và ghé thăm trong tập huấn luyện.")
     if not result["results"]:
-        st.warning("Không có địa điểm phù hợp. Hãy thử chọn khu vực rộng hơn, bớt giới hạn loại hình hoặc điều chỉnh ngân sách.")
+        st.warning("Không có địa điểm phù hợp. Hãy thử mở rộng khu vực, khung giờ hoặc điều chỉnh các bộ lọc.")
     else:
         def render_recommendations(rows):
             for rec in rows:
@@ -165,6 +175,16 @@ if submitted:
                         else:
                             st.metric("Điểm tương đồng", f"{rec['score']:.3f}".replace(".", ","))
                     st.write(display_description(item))
+                    visit = rec.get("visit_time")
+                    if visit:
+                        if visit["status"] == "fits":
+                            st.write(f"Khung tham quan theo giờ mở cửa công bố · {visit['start']}–{visit['end']}")
+                        else:
+                            st.write("Chưa đủ thông tin giờ mở cửa để đối chiếu lịch của bạn.")
+                        if visit.get("source"):
+                            st.markdown(f"[Xem nguồn giờ mở cửa]({visit['source']})")
+                        if visit.get("note"):
+                            st.caption(visit["note"])
                     price = rec["price"]
                     if price["confirmed"]:
                         unit = PRICE_UNITS.get(item.get("price_unit"), "")
@@ -186,7 +206,7 @@ if submitted:
                         st.write("Chưa có thông tin giá vé.")
                     st.markdown("**Vì sao địa điểm này được gợi ý?** " + " · ".join(rec["reason"]))
 
-        if budget_enabled:
+        if result["budget_max"] is not None:
             verified = [row for row in result["results"] if row["price"]["confirmed"] and row["price"]["amount"] <= result["budget_max"]]
             unverified = [row for row in result["results"] if not row["price"]["confirmed"]]
             st.subheader(f"Giá vé đã kiểm tra và trong ngân sách ({len(verified)})")

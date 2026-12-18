@@ -27,4 +27,6 @@ When a budget is entered, the interface now separates recommendations with a sou
 
 ## Limitations
 
-The overlay does not add independent verification or refresh the existing prices. Current fees, applicability by visitor type, opening hours, and trip duration require source-by-source verification before they can drive hard filters.
+The initial overlay carried over prices from v4. On 18 December 2026, the demo overlay updated VN0105 to the standard ticket price of 60,000 VND using the [museum's official terms](https://ticket.baotangchungtichchientranh.vn/terms-and-conditions.html). Four items now meet the demo's price evidence requirements. The historical v4 figures above still describe the benchmark inputs.
+
+The separate [visit hours table](../data/processed/tourism_catalog/visit_hours.csv) adds published weekly schedules for three items. The demo uses the visitor's planned duration to find one continuous slot on the selected date. Holiday exceptions and announced closures require a separate source check.

@@ -1,7 +1,9 @@
 """Behavior tests for Task 07 demo loading, filtering, and deterministic ranking."""
 import unittest
+from datetime import date, time
 
 from src.demo.engine import DemoEngine, load_catalog, price_status
+from src.demo.visit_time import VisitWindow
 
 
 class DemoEngineTests(unittest.TestCase):
@@ -61,6 +63,23 @@ class DemoEngineTests(unittest.TestCase):
         self.assertEqual(self.engine.duration_metadata_count, 0)
         result = self.engine.recommend(categories=["nature"], limit=3)
         self.assertEqual(result["duration_metadata_count"], 0)
+
+    def test_visit_window_checks_weekday_and_last_entry(self):
+        monday = date(2026, 12, 21)
+        result = self.engine.recommend(
+            visit_window=VisitWindow(monday, time(17, 1), time(18), 15)
+        )
+        self.assertEqual([r["item"]["item_id"] for r in result["results"]], ["VN0107"])
+        self.assertEqual(result["filter_counts"]["time_no_fit"], 2)
+        self.assertEqual(result["filter_counts"]["time_unknown_excluded"], 113)
+
+    def test_visit_window_can_show_unknown_after_matches(self):
+        result = self.engine.recommend(
+            visit_window=VisitWindow(date(2026, 12, 18), time(7), time(10), 60),
+            include_unknown_hours=True, limit=4,
+        )
+        self.assertEqual([r["visit_time"]["status"] for r in result["results"]],
+                         ["fits", "fits", "fits", "unknown"])
 
     def test_empty_result(self):
         result = self.engine.recommend(province="__no_catalog_province__", limit=5)
