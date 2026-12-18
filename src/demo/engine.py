@@ -150,14 +150,14 @@ class DemoEngine:
                 method = "Content-Based"
             else:
                 scores = self.models.popularity.copy(); method = "Popularity"
-                fallback = True; fallback_reason = "Người dùng mô phỏng chưa có positive history trong train."
+                fallback = True; fallback_reason = "Hồ sơ này chưa có lượt thích, lưu hoặc ghé thăm trong tập huấn luyện."
         else:
             explicit = self._explicit_profile_scores(categories, region, province)
             if explicit is not None:
                 scores = explicit; method = "Content-Based (hồ sơ sở thích khai báo)"
             else:
                 scores = self.models.popularity.copy(); method = "Popularity"
-                fallback = True; fallback_reason = "Chưa có đủ category/vùng/tỉnh để tạo hồ sơ nội dung."
+                fallback = True; fallback_reason = "Chưa đủ thông tin về loại hình du lịch hoặc khu vực bạn quan tâm."
         candidates, filter_counts = self._candidate_filter(user_id, protocol, region, province, categories, budget_max, strict_budget)
         scored = [(i, float(scores[i])) for i in candidates]
         if sort_by == "name":
@@ -181,17 +181,17 @@ class DemoEngine:
             item = self.catalog[index]
             reason = []
             if categories and item.get("category") in categories:
-                reason.append("Thuộc category bạn chọn")
+                reason.append("Thuộc loại hình du lịch bạn chọn")
             if region:
                 reason.append("Thuộc vùng bạn chọn")
             if province:
-                reason.append("Thuộc tỉnh/thành bạn chọn")
+                reason.append("Nằm trong tỉnh hoặc thành phố bạn chọn")
             if user_id and not fallback and item.get("category") in liked_categories:
-                reason.append("Category từng có positive interaction trong lịch sử mô phỏng")
+                reason.append("Cùng loại hình với địa điểm từng được thích, lưu hoặc ghé thăm trong hồ sơ mô phỏng")
             if not reason and not fallback:
-                reason.append("Xếp hạng theo độ tương đồng nội dung catalog")
+                reason.append("Có thông tin tương đồng với các địa điểm bạn quan tâm")
             if fallback:
-                reason.append("Popularity fallback từ positive events trong train")
+                reason.append("Xếp hạng theo số lượt thích, lưu và ghé thăm trong tập huấn luyện")
             results.append({"rank": rank, "score": score, "item": item, "reason": reason,
                             "price": price_status(item, self.metadata_by_id.get(item["item_id"]))})
         duration_known = self.duration_metadata_count
